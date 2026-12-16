@@ -1,0 +1,5 @@
+openpyxl==3.1.5
+pytest==9.2.0
+# solo para etl.publicar (SFTP LAN)
+paramiko
+python-dotenv

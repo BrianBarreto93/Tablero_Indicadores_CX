@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Facilidad y Satisfacción · Claro</title>
+<meta name="description" content="Seguimiento mensual de los indicadores de Facilidad y Satisfacción (SAT) de Compañía, Masivo (UMM) y Corporativo (UMC), por categoría y tipo de estudio.">
+<!-- Tema guardado antes de pintar (evita el parpadeo) -->
+<script>try{var t=localStorage.getItem('facilidad-sat-tema');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<!-- Si el navegador no puede correr el tablero (muy viejo), el mensaje queda a la vista en lugar de una página en blanco -->
+<script>window.addEventListener('error',function(e){var r=document.getElementById('raiz');if(r&&!r.firstChild){r.innerHTML='<p style="padding:32px;font:15px/1.5 system-ui,sans-serif">No se pudo abrir el tablero en este navegador. Ábrelo en Chrome o Edge actualizados.<br><small style="color:#777">'+String(e.message||'').replace(/</g,'&lt;')+'</small></p>'}});</script>
+</head>
+<body>
+<div id="raiz"></div>
+<noscript><p style="padding:24px">Este tablero necesita JavaScript.</p></noscript>
+<!-- En la salida final etl/construir.py cambia esta etiqueta por los datos del mes (un solo HTML para Avanza) -->
+<script src="datos.js"></script>
+<script type="module" src="/src/main.jsx"></script>
+</body>
+</html>

@@ -1,0 +1,1477 @@
+﻿indicador;segmento;numero;categoria;tipo_fila;estudio;nombre_indicador;fuente;mes;encuestas;positivos;porcentaje;suma_al_indicador
+Facilidad;UMM;01;Venta;Categoría;;;;2026-01-01;4597;3719;80,90;
+Facilidad;UMM;01;Venta;Categoría;;;;2026-02-01;676;546;80,77;
+Facilidad;UMM;01;Venta;Categoría;;;;2026-03-01;668;514;76,95;
+Facilidad;UMM;01;Venta;Categoría;;;;2026-04-01;1286;1005;78,15;
+Facilidad;UMM;01;Venta;Categoría;;;;2026-05-01;1045;822;78,66;
+Facilidad;UMM;01;Venta;Categoría;;;;2026-06-01;1019;812;79,69;
+Facilidad;UMM;01;Venta;Categoría;;;;2026-07-01;1543;1207;78,22;
+Facilidad;UMM;01;Venta;Categoría;;;;2026-08-01;915;719;78,58;
+Facilidad;UMM;01;Venta;Categoría;;;;2026-09-01;945;756;80,00;
+Facilidad;UMM;01;Venta;Categoría;;;;2026-10-01;1569;1255;79,99;
+Facilidad;UMM;01;Venta;Categoría;;;;2026-11-01;1639;1356;82,73;
+Facilidad;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-01-01;103;82;79,61;Sí
+Facilidad;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-02-01;179;136;75,98;Sí
+Facilidad;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-03-01;125;92;73,60;Sí
+Facilidad;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-04-01;261;205;78,54;Sí
+Facilidad;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-05-01;213;179;84,04;Sí
+Facilidad;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-06-01;260;208;80,00;Sí
+Facilidad;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-07-01;452;359;79,42;Sí
+Facilidad;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-08-01;379;304;80,21;Sí
+Facilidad;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-09-01;391;308;78,77;Sí
+Facilidad;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-10-01;648;493;76,08;Sí
+Facilidad;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-11-01;322;255;79,19;Sí
+Facilidad;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-01-01;4288;3462;80,74;Sí
+Facilidad;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-02-01;291;239;82,13;Sí
+Facilidad;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-03-01;341;261;76,54;Sí
+Facilidad;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-04-01;820;636;77,56;Sí
+Facilidad;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-05-01;629;488;77,58;Sí
+Facilidad;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-06-01;556;431;77,52;Sí
+Facilidad;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-07-01;891;663;74,41;Sí
+Facilidad;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-08-01;423;311;73,52;Sí
+Facilidad;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-09-01;441;344;78,00;Sí
+Facilidad;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-10-01;573;436;76,09;Sí
+Facilidad;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-11-01;453;323;71,30;Sí
+Facilidad;UMM;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-01-01;206;175;84,95;Sí
+Facilidad;UMM;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-02-01;206;171;83,01;Sí
+Facilidad;UMM;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-03-01;202;161;79,70;Sí
+Facilidad;UMM;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-04-01;205;164;80,00;Sí
+Facilidad;UMM;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-05-01;203;155;76,35;Sí
+Facilidad;UMM;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-06-01;203;173;85,22;Sí
+Facilidad;UMM;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-07-01;200;185;92,50;Sí
+Facilidad;UMM;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-08-01;113;104;92,04;Sí
+Facilidad;UMM;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-09-01;113;104;92,04;Sí
+Facilidad;UMM;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-10-01;348;326;93,68;Sí
+Facilidad;UMM;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-11-01;864;778;90,05;Sí
+Facilidad;UMM;02;Migración;Categoría;;;;2026-01-01;1228;868;70,68;
+Facilidad;UMM;02;Migración;Categoría;;;;2026-02-01;988;639;64,68;
+Facilidad;UMM;02;Migración;Categoría;;;;2026-03-01;936;585;62,50;
+Facilidad;UMM;02;Migración;Categoría;;;;2026-04-01;715;474;66,29;
+Facilidad;UMM;02;Migración;Categoría;;;;2026-05-01;638;369;57,84;
+Facilidad;UMM;02;Migración;Categoría;;;;2026-06-01;719;361;50,21;
+Facilidad;UMM;02;Migración;Categoría;;;;2026-07-01;836;433;51,79;
+Facilidad;UMM;02;Migración;Categoría;;;;2026-08-01;898;467;52,00;
+Facilidad;UMM;02;Migración;Categoría;;;;2026-09-01;571;338;59,19;
+Facilidad;UMM;02;Migración;Categoría;;;;2026-10-01;569;405;71,18;
+Facilidad;UMM;02;Migración;Categoría;;;;2026-11-01;972;738;75,93;
+Facilidad;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-01-01;1228;868;70,68;Sí
+Facilidad;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-02-01;988;639;64,68;Sí
+Facilidad;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-03-01;936;585;62,50;Sí
+Facilidad;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-04-01;715;474;66,29;Sí
+Facilidad;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-05-01;638;369;57,84;Sí
+Facilidad;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-06-01;719;361;50,21;Sí
+Facilidad;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-07-01;836;433;51,79;Sí
+Facilidad;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-08-01;898;467;52,00;Sí
+Facilidad;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-09-01;571;338;59,19;Sí
+Facilidad;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-10-01;569;405;71,18;Sí
+Facilidad;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-11-01;972;738;75,93;Sí
+Facilidad;UMM;03;Visita;Categoría;;;;2026-01-01;7408;5495;74,18;
+Facilidad;UMM;03;Visita;Categoría;;;;2026-02-01;6444;4503;69,88;
+Facilidad;UMM;03;Visita;Categoría;;;;2026-03-01;6786;4867;71,72;
+Facilidad;UMM;03;Visita;Categoría;;;;2026-04-01;7366;5186;70,40;
+Facilidad;UMM;03;Visita;Categoría;;;;2026-05-01;7478;5026;67,21;
+Facilidad;UMM;03;Visita;Categoría;;;;2026-06-01;6818;4252;62,36;
+Facilidad;UMM;03;Visita;Categoría;;;;2026-07-01;7350;4277;58,19;
+Facilidad;UMM;03;Visita;Categoría;;;;2026-08-01;7738;4583;59,23;
+Facilidad;UMM;03;Visita;Categoría;;;;2026-09-01;5014;3164;63,10;
+Facilidad;UMM;03;Visita;Categoría;;;;2026-10-01;4150;2461;59,30;
+Facilidad;UMM;03;Visita;Categoría;;;;2026-11-01;7944;5471;68,87;
+Facilidad;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-01-01;7408;5495;74,18;Sí
+Facilidad;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-02-01;6444;4503;69,88;Sí
+Facilidad;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-03-01;6786;4867;71,72;Sí
+Facilidad;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-04-01;7366;5186;70,40;Sí
+Facilidad;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-05-01;7478;5026;67,21;Sí
+Facilidad;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-06-01;6818;4252;62,36;Sí
+Facilidad;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-07-01;7350;4277;58,19;Sí
+Facilidad;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-08-01;7738;4583;59,23;Sí
+Facilidad;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-09-01;5014;3164;63,10;Sí
+Facilidad;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-10-01;4150;2461;59,30;Sí
+Facilidad;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-11-01;7944;5471;68,87;Sí
+Facilidad;UMM;04;Soporte;Categoría;;;;2026-01-01;1324;522;39,43;
+Facilidad;UMM;04;Soporte;Categoría;;;;2026-02-01;1266;478;37,76;
+Facilidad;UMM;04;Soporte;Categoría;;;;2026-03-01;1507;532;35,30;
+Facilidad;UMM;04;Soporte;Categoría;;;;2026-04-01;1426;526;36,89;
+Facilidad;UMM;04;Soporte;Categoría;;;;2026-05-01;1334;437;32,76;
+Facilidad;UMM;04;Soporte;Categoría;;;;2026-06-01;1654;543;32,83;
+Facilidad;UMM;04;Soporte;Categoría;;;;2026-07-01;1755;557;31,74;
+Facilidad;UMM;04;Soporte;Categoría;;;;2026-08-01;1724;571;33,12;
+Facilidad;UMM;04;Soporte;Categoría;;;;2026-09-01;3804;1544;40,59;
+Facilidad;UMM;04;Soporte;Categoría;;;;2026-10-01;793;314;39,60;
+Facilidad;UMM;04;Soporte;Categoría;;;;2026-11-01;1231;435;35,34;
+Facilidad;UMM;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-01-01;1324;522;39,43;Sí
+Facilidad;UMM;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-02-01;1266;478;37,76;Sí
+Facilidad;UMM;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-03-01;1507;532;35,30;Sí
+Facilidad;UMM;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-04-01;1426;526;36,89;Sí
+Facilidad;UMM;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-05-01;1334;437;32,76;Sí
+Facilidad;UMM;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-06-01;1654;543;32,83;Sí
+Facilidad;UMM;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-07-01;1755;557;31,74;Sí
+Facilidad;UMM;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-08-01;1724;571;33,12;Sí
+Facilidad;UMM;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-09-01;3804;1544;40,59;Sí
+Facilidad;UMM;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-10-01;793;314;39,60;Sí
+Facilidad;UMM;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-11-01;1231;435;35,34;Sí
+Facilidad;UMM;05;Factura y pago;Categoría;;;;2026-01-01;1212;982;81,02;
+Facilidad;UMM;05;Factura y pago;Categoría;;;;2026-02-01;1406;1149;81,72;
+Facilidad;UMM;05;Factura y pago;Categoría;;;;2026-03-01;1408;1142;81,11;
+Facilidad;UMM;05;Factura y pago;Categoría;;;;2026-04-01;1222;988;80,85;
+Facilidad;UMM;05;Factura y pago;Categoría;;;;2026-05-01;1209;966;79,90;
+Facilidad;UMM;05;Factura y pago;Categoría;;;;2026-06-01;1116;889;79,66;
+Facilidad;UMM;05;Factura y pago;Categoría;;;;2026-07-01;1106;907;82,01;
+Facilidad;UMM;05;Factura y pago;Categoría;;;;2026-08-01;753;614;81,54;
+Facilidad;UMM;05;Factura y pago;Categoría;;;;2026-09-01;811;648;79,90;
+Facilidad;UMM;05;Factura y pago;Categoría;;;;2026-10-01;814;751;92,26;
+Facilidad;UMM;05;Factura y pago;Categoría;;;;2026-11-01;1628;1460;89,68;
+Facilidad;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefonico /Contenido y pago;2026-01-01;605;460;76,03;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefonico /Contenido y pago;2026-02-01;703;557;79,23;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefonico /Contenido y pago;2026-03-01;703;552;78,52;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefonico /Contenido y pago;2026-04-01;611;469;76,76;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefonico /Contenido y pago;2026-05-01;604;464;76,82;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefonico /Contenido y pago;2026-06-01;554;424;76,53;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefonico /Contenido y pago;2026-07-01;550;414;75,27;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefonico /Contenido y pago;2026-08-01;346;262;75,72;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefonico /Contenido y pago;2026-09-01;405;307;75,80;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefonico /Contenido y pago;2026-10-01;407;373;91,65;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefonico /Contenido y pago;2026-11-01;824;720;87,38;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefonico /Contenido y pago;2026-01-01;607;522;86,00;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefonico /Contenido y pago;2026-02-01;703;592;84,21;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefonico /Contenido y pago;2026-03-01;705;590;83,69;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefonico /Contenido y pago;2026-04-01;611;519;84,94;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefonico /Contenido y pago;2026-05-01;605;502;82,98;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefonico /Contenido y pago;2026-06-01;562;465;82,74;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefonico /Contenido y pago;2026-07-01;556;493;88,67;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefonico /Contenido y pago;2026-08-01;407;352;86,49;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefonico /Contenido y pago;2026-09-01;406;341;83,99;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefonico /Contenido y pago;2026-10-01;407;378;92,87;Sí
+Facilidad;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefonico /Contenido y pago;2026-11-01;804;740;92,04;Sí
+Facilidad;UMM;06;Atención asistida;Categoría;;;;2026-01-01;395524;280916;71,02;
+Facilidad;UMM;06;Atención asistida;Categoría;;;;2026-02-01;355497;252434;71,01;
+Facilidad;UMM;06;Atención asistida;Categoría;;;;2026-03-01;322215;224311;69,62;
+Facilidad;UMM;06;Atención asistida;Categoría;;;;2026-04-01;304350;210792;69,26;
+Facilidad;UMM;06;Atención asistida;Categoría;;;;2026-05-01;292151;205557;70,36;
+Facilidad;UMM;06;Atención asistida;Categoría;;;;2026-06-01;286627;195808;68,31;
+Facilidad;UMM;06;Atención asistida;Categoría;;;;2026-07-01;280037;192707;68,81;
+Facilidad;UMM;06;Atención asistida;Categoría;;;;2026-08-01;279815;195440;69,85;
+Facilidad;UMM;06;Atención asistida;Categoría;;;;2026-09-01;293516;211190;71,95;
+Facilidad;UMM;06;Atención asistida;Categoría;;;;2026-10-01;330762;240942;72,84;
+Facilidad;UMM;06;Atención asistida;Categoría;;;;2026-11-01;282445;207241;73,37;
+Facilidad;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-01-01;306096;213986;69,91;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-02-01;280300;196280;70,02;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-03-01;233824;160973;68,84;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-04-01;218090;148304;68,00;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-05-01;203965;140745;69,00;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-06-01;201099;134447;66,86;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-07-01;200652;134184;66,87;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-08-01;196038;131770;67,22;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-09-01;203475;139748;68,68;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-10-01;231690;163212;70,44;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-11-01;187132;132611;70,86;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-01-01;80886;62571;77,36;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-02-01;71888;54557;75,89;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-03-01;77896;58109;74,60;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-04-01;78016;58530;75,02;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-05-01;79057;60011;75,91;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-06-01;71548;54483;76,15;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-07-01;70936;53696;75,70;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-08-01;76098;58782;77,25;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-09-01;85422;68212;79,85;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-10-01;96486;76301;79,08;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-11-01;88943;71028;79,86;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-01-01;8542;4359;51,03;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-02-01;3309;1597;48,26;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-03-01;10495;5229;49,82;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-04-01;8244;3958;48,01;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-05-01;9129;4801;52,59;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-06-01;13980;6878;49,20;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-07-01;8449;4827;57,13;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-08-01;7679;4888;63,65;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-09-01;4619;3230;69,93;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-10-01;2586;1429;55,26;Sí
+Facilidad;UMM;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-11-01;6370;3602;56,55;Sí
+Facilidad;UMM;07;Atención digital;Categoría;;;;2026-01-01;52527;41411;78,84;
+Facilidad;UMM;07;Atención digital;Categoría;;;;2026-02-01;58497;46365;79,26;
+Facilidad;UMM;07;Atención digital;Categoría;;;;2026-03-01;66184;51590;77,95;
+Facilidad;UMM;07;Atención digital;Categoría;;;;2026-04-01;60032;45970;76,58;
+Facilidad;UMM;07;Atención digital;Categoría;;;;2026-05-01;57611;44247;76,80;
+Facilidad;UMM;07;Atención digital;Categoría;;;;2026-06-01;56015;42399;75,69;
+Facilidad;UMM;07;Atención digital;Categoría;;;;2026-07-01;56794;42255;74,40;
+Facilidad;UMM;07;Atención digital;Categoría;;;;2026-08-01;40205;29262;72,78;
+Facilidad;UMM;07;Atención digital;Categoría;;;;2026-09-01;73736;56178;76,19;
+Facilidad;UMM;07;Atención digital;Categoría;;;;2026-10-01;86870;65714;75,65;
+Facilidad;UMM;07;Atención digital;Categoría;;;;2026-11-01;79941;62650;78,37;
+Facilidad;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-01-01;39109;30053;76,84;Sí
+Facilidad;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-02-01;45933;35853;78,05;Sí
+Facilidad;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-03-01;49832;38524;77,31;Sí
+Facilidad;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-04-01;45173;34134;75,56;Sí
+Facilidad;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-05-01;44219;33682;76,17;Sí
+Facilidad;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-06-01;43976;33056;75,17;Sí
+Facilidad;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-07-01;44228;32776;74,11;Sí
+Facilidad;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-08-01;28096;19941;70,97;Sí
+Facilidad;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-09-01;59459;44292;74,49;Sí
+Facilidad;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-10-01;63509;46017;72,46;Sí
+Facilidad;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-11-01;55794;42237;75,70;Sí
+Facilidad;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-01-01;13418;11358;84,65;Sí
+Facilidad;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-02-01;12564;10512;83,67;Sí
+Facilidad;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-03-01;16352;13066;79,90;Sí
+Facilidad;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-04-01;14859;11836;79,66;Sí
+Facilidad;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-05-01;13392;10565;78,89;Sí
+Facilidad;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-06-01;12039;9343;77,61;Sí
+Facilidad;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-07-01;12566;9479;75,43;Sí
+Facilidad;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-08-01;12109;9321;76,98;Sí
+Facilidad;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-09-01;14277;11886;83,25;Sí
+Facilidad;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-10-01;23361;19697;84,32;Sí
+Facilidad;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-11-01;24147;20413;84,54;Sí
+Facilidad;UMM;;;Total;;;;2026-01-01;463820;333913;71,99;
+Facilidad;UMM;;;Total;;;;2026-02-01;424774;306114;72,07;
+Facilidad;UMM;;;Total;;;;2026-03-01;399704;283541;70,94;
+Facilidad;UMM;;;Total;;;;2026-04-01;376397;264941;70,39;
+Facilidad;UMM;;;Total;;;;2026-05-01;361466;257424;71,22;
+Facilidad;UMM;;;Total;;;;2026-06-01;353968;245064;69,23;
+Facilidad;UMM;;;Total;;;;2026-07-01;349421;242343;69,36;
+Facilidad;UMM;;;Total;;;;2026-08-01;332048;231656;69,77;
+Facilidad;UMM;;;Total;;;;2026-09-01;378397;273818;72,36;
+Facilidad;UMM;;;Total;;;;2026-10-01;425527;311842;73,28;
+Facilidad;UMM;;;Total;;;;2026-11-01;375800;279351;74,34;
+Facilidad;UMC;01;Venta;Categoría;;;;2026-09-01;249;217;87,15;
+Facilidad;UMC;01;Venta;Categoría;;;;2026-10-01;267;238;89,14;
+Facilidad;UMC;01;Venta;Categoría;;;;2026-11-01;252;219;86,90;
+Facilidad;UMC;01;Venta;Estudio;Compra Fijo Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-09-01;122;103;84,43;Sí
+Facilidad;UMC;01;Venta;Estudio;Compra Fijo Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-10-01;134;118;88,06;Sí
+Facilidad;UMC;01;Venta;Estudio;Compra Fijo Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-11-01;121;103;85,12;Sí
+Facilidad;UMC;01;Venta;Estudio;Compra Movil Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-09-01;127;114;89,76;Sí
+Facilidad;UMC;01;Venta;Estudio;Compra Movil Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-10-01;133;120;90,23;Sí
+Facilidad;UMC;01;Venta;Estudio;Compra Movil Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-11-01;131;116;88,55;Sí
+Facilidad;UMC;02;Migración;Categoría;;;;2026-01-01;4;4;100,00;
+Facilidad;UMC;02;Migración;Categoría;;;;2026-02-01;6;4;66,67;
+Facilidad;UMC;02;Migración;Categoría;;;;2026-03-01;8;4;50,00;
+Facilidad;UMC;02;Migración;Categoría;;;;2026-04-01;4;4;100,00;
+Facilidad;UMC;02;Migración;Categoría;;;;2026-06-01;26;14;53,85;
+Facilidad;UMC;02;Migración;Categoría;;;;2026-07-01;2;2;100,00;
+Facilidad;UMC;02;Migración;Categoría;;;;2026-08-01;2;2;100,00;
+Facilidad;UMC;02;Migración;Categoría;;;;2026-09-01;2;2;100,00;
+Facilidad;UMC;02;Migración;Categoría;;;;2026-10-01;6;4;66,67;
+Facilidad;UMC;02;Migración;Categoría;;;;2026-11-01;51;28;54,90;
+Facilidad;UMC;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-01-01;4;4;100,00;Sí
+Facilidad;UMC;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-02-01;6;4;66,67;Sí
+Facilidad;UMC;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-03-01;8;4;50,00;Sí
+Facilidad;UMC;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-04-01;4;4;100,00;Sí
+Facilidad;UMC;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-06-01;26;14;53,85;Sí
+Facilidad;UMC;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-07-01;2;2;100,00;Sí
+Facilidad;UMC;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-08-01;2;2;100,00;Sí
+Facilidad;UMC;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-09-01;2;2;100,00;Sí
+Facilidad;UMC;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-10-01;6;4;66,67;Sí
+Facilidad;UMC;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-11-01;51;28;54,90;Sí
+Facilidad;UMC;03;Visita;Categoría;;;;2026-01-01;248;187;75,40;
+Facilidad;UMC;03;Visita;Categoría;;;;2026-02-01;280;194;69,29;
+Facilidad;UMC;03;Visita;Categoría;;;;2026-03-01;235;164;69,79;
+Facilidad;UMC;03;Visita;Categoría;;;;2026-04-01;269;180;66,91;
+Facilidad;UMC;03;Visita;Categoría;;;;2026-05-01;218;154;70,64;
+Facilidad;UMC;03;Visita;Categoría;;;;2026-06-01;244;154;63,11;
+Facilidad;UMC;03;Visita;Categoría;;;;2026-07-01;266;161;60,53;
+Facilidad;UMC;03;Visita;Categoría;;;;2026-08-01;293;218;74,40;
+Facilidad;UMC;03;Visita;Categoría;;;;2026-09-01;301;185;61,46;
+Facilidad;UMC;03;Visita;Categoría;;;;2026-10-01;352;241;68,47;
+Facilidad;UMC;03;Visita;Categoría;;;;2026-11-01;259;184;71,04;
+Facilidad;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-01-01;248;187;75,40;Sí
+Facilidad;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-02-01;280;194;69,29;Sí
+Facilidad;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-03-01;235;164;69,79;Sí
+Facilidad;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-04-01;269;180;66,91;Sí
+Facilidad;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-05-01;218;154;70,64;Sí
+Facilidad;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-06-01;244;154;63,11;Sí
+Facilidad;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-07-01;266;161;60,53;Sí
+Facilidad;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-08-01;293;218;74,40;Sí
+Facilidad;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-09-01;301;185;61,46;Sí
+Facilidad;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-10-01;352;241;68,47;Sí
+Facilidad;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-11-01;259;184;71,04;Sí
+Facilidad;UMC;05;Factura y pago;Categoría;;;;2026-01-01;303;219;72,28;
+Facilidad;UMC;05;Factura y pago;Categoría;;;;2026-02-01;303;227;74,92;
+Facilidad;UMC;05;Factura y pago;Categoría;;;;2026-03-01;303;226;74,59;
+Facilidad;UMC;05;Factura y pago;Categoría;;;;2026-04-01;300;224;74,67;
+Facilidad;UMC;05;Factura y pago;Categoría;;;;2026-05-01;267;200;74,91;
+Facilidad;UMC;05;Factura y pago;Categoría;;;;2026-06-01;307;209;68,08;
+Facilidad;UMC;05;Factura y pago;Categoría;;;;2026-07-01;255;189;74,12;
+Facilidad;UMC;05;Factura y pago;Categoría;;;;2026-08-01;121;95;78,51;
+Facilidad;UMC;05;Factura y pago;Categoría;;;;2026-09-01;313;268;85,62;
+Facilidad;UMC;05;Factura y pago;Categoría;;;;2026-10-01;263;225;85,55;
+Facilidad;UMC;05;Factura y pago;Categoría;;;;2026-11-01;638;547;85,74;
+Facilidad;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-01-01;148;108;72,97;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-02-01;144;100;69,44;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-03-01;134;90;67,16;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-04-01;93;68;73,12;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-05-01;57;38;66,67;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-06-01;148;96;64,86;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-07-01;126;92;73,02;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-08-01;62;50;80,65;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-09-01;159;130;81,76;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-10-01;158;130;82,28;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-11-01;330;272;82,42;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-01-01;155;111;71,61;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-02-01;159;127;79,87;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-03-01;169;136;80,47;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-04-01;207;156;75,36;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-05-01;210;162;77,14;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-06-01;159;113;71,07;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-07-01;129;97;75,19;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-08-01;59;45;76,27;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-09-01;154;138;89,61;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-10-01;105;95;90,48;Sí
+Facilidad;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-11-01;308;275;89,29;Sí
+Facilidad;UMC;06;Atención asistida;Categoría;;;;2026-01-01;32448;23114;71,23;
+Facilidad;UMC;06;Atención asistida;Categoría;;;;2026-02-01;30768;22030;71,60;
+Facilidad;UMC;06;Atención asistida;Categoría;;;;2026-03-01;18202;12561;69,01;
+Facilidad;UMC;06;Atención asistida;Categoría;;;;2026-04-01;16306;11375;69,76;
+Facilidad;UMC;06;Atención asistida;Categoría;;;;2026-05-01;17711;12408;70,06;
+Facilidad;UMC;06;Atención asistida;Categoría;;;;2026-06-01;16251;11326;69,69;
+Facilidad;UMC;06;Atención asistida;Categoría;;;;2026-07-01;17596;12369;70,29;
+Facilidad;UMC;06;Atención asistida;Categoría;;;;2026-08-01;16285;11383;69,90;
+Facilidad;UMC;06;Atención asistida;Categoría;;;;2026-09-01;16820;11876;70,61;
+Facilidad;UMC;06;Atención asistida;Categoría;;;;2026-10-01;16799;11635;69,26;
+Facilidad;UMC;06;Atención asistida;Categoría;;;;2026-11-01;15099;11214;74,27;
+Facilidad;UMC;06;Atención asistida;Estudio;Operativo CAV;;;2026-11-01;696;695;99,86;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-01-01;31131;22184;71,26;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-02-01;29793;21347;71,65;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-03-01;16319;11528;70,64;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-04-01;14616;10374;70,98;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-05-01;15041;10826;71,98;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-06-01;13639;9815;71,96;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-07-01;15570;11076;71,14;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-08-01;14242;10050;70,57;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-09-01;14857;10562;71,09;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-10-01;14180;9961;70,25;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-11-01;12221;8889;72,74;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-01-01;1294;919;71,02;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-02-01;975;683;70,05;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-03-01;1231;824;66,94;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-04-01;1275;882;69,18;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-05-01;1794;1247;69,51;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-06-01;1596;1153;72,24;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-07-01;1603;1168;72,86;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-08-01;1691;1238;73,21;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-09-01;1623;1199;73,88;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-10-01;2269;1574;69,37;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-11-01;2001;1520;75,96;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-01-01;23;11;47,83;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-03-01;652;209;32,06;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-04-01;415;119;28,67;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-05-01;876;335;38,24;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-06-01;1016;358;35,24;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-07-01;423;125;29,55;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-08-01;352;95;26,99;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-09-01;340;115;33,82;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-10-01;350;100;28,57;Sí
+Facilidad;UMC;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-11-01;181;110;60,77;Sí
+Facilidad;UMC;07;Atención digital;Categoría;;;;2026-01-01;2447;1781;72,78;
+Facilidad;UMC;07;Atención digital;Categoría;;;;2026-02-01;2683;1980;73,80;
+Facilidad;UMC;07;Atención digital;Categoría;;;;2026-03-01;2590;1882;72,66;
+Facilidad;UMC;07;Atención digital;Categoría;;;;2026-04-01;2247;1714;76,28;
+Facilidad;UMC;07;Atención digital;Categoría;;;;2026-05-01;2129;1482;69,61;
+Facilidad;UMC;07;Atención digital;Categoría;;;;2026-06-01;2083;1524;73,16;
+Facilidad;UMC;07;Atención digital;Categoría;;;;2026-07-01;2065;1433;69,39;
+Facilidad;UMC;07;Atención digital;Categoría;;;;2026-08-01;1857;1320;71,08;
+Facilidad;UMC;07;Atención digital;Categoría;;;;2026-09-01;1313;933;71,06;
+Facilidad;UMC;07;Atención digital;Categoría;;;;2026-10-01;2066;1419;68,68;
+Facilidad;UMC;07;Atención digital;Categoría;;;;2026-11-01;1500;1004;66,93;
+Facilidad;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-01-01;889;652;73,34;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-02-01;740;553;74,73;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-03-01;900;664;73,78;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-04-01;851;626;73,56;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-05-01;837;594;70,97;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-06-01;771;580;75,23;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-07-01;786;563;71,63;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-08-01;721;551;76,42;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-09-01;610;427;70,00;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-10-01;814;576;70,76;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-11-01;649;456;70,26;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-01-01;290;217;74,83;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-02-01;314;215;68,47;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-03-01;268;198;73,88;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-04-01;275;203;73,82;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-05-01;280;193;68,93;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-06-01;204;158;77,45;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-07-01;187;138;73,80;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-08-01;176;120;68,18;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-09-01;158;116;73,42;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-10-01;347;228;65,71;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-11-01;227;164;72,25;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-01-01;1268;912;71,92;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-02-01;1629;1212;74,40;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-03-01;1422;1020;71,73;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-04-01;1121;885;78,95;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-05-01;1012;695;68,68;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-06-01;1108;786;70,94;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-07-01;1092;732;67,03;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-08-01;960;649;67,60;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-09-01;545;390;71,56;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-10-01;905;615;67,96;Sí
+Facilidad;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-11-01;624;384;61,54;Sí
+Facilidad;UMC;;;Total;;;;2026-01-01;35450;25305;71,38;
+Facilidad;UMC;;;Total;;;;2026-02-01;34040;24435;71,78;
+Facilidad;UMC;;;Total;;;;2026-03-01;21338;14837;69,53;
+Facilidad;UMC;;;Total;;;;2026-04-01;19126;13497;70,57;
+Facilidad;UMC;;;Total;;;;2026-05-01;20325;14244;70,08;
+Facilidad;UMC;;;Total;;;;2026-06-01;18911;13227;69,94;
+Facilidad;UMC;;;Total;;;;2026-07-01;20184;14154;70,12;
+Facilidad;UMC;;;Total;;;;2026-08-01;18558;13018;70,15;
+Facilidad;UMC;;;Total;;;;2026-09-01;18998;13481;70,96;
+Facilidad;UMC;;;Total;;;;2026-10-01;19753;13762;69,67;
+Facilidad;UMC;;;Total;;;;2026-11-01;17799;13196;74,14;
+Facilidad;Compañía;;;Total;;;;2026-01-01;499270;359218;71,95;
+Facilidad;Compañía;;;Total;;;;2026-02-01;458814;330549;72,04;
+Facilidad;Compañía;;;Total;;;;2026-03-01;421042;298378;70,87;
+Facilidad;Compañía;;;Total;;;;2026-04-01;395523;278438;70,40;
+Facilidad;Compañía;;;Total;;;;2026-05-01;381791;271668;71,16;
+Facilidad;Compañía;;;Total;;;;2026-06-01;372879;258291;69,27;
+Facilidad;Compañía;;;Total;;;;2026-07-01;369605;256497;69,40;
+Facilidad;Compañía;;;Total;;;;2026-08-01;350606;244674;69,79;
+Facilidad;Compañía;;;Total;;;;2026-09-01;397395;287299;72,30;
+Facilidad;Compañía;;;Total;;;;2026-10-01;445280;325604;73,12;
+Facilidad;Compañía;;;Total;;;;2026-11-01;393599;292547;74,33;
+Facilidad;Compañía;01;Venta;Categoría;;;;2026-01-01;4597;3719;80,90;
+Facilidad;Compañía;01;Venta;Categoría;;;;2026-02-01;676;546;80,77;
+Facilidad;Compañía;01;Venta;Categoría;;;;2026-03-01;668;514;76,95;
+Facilidad;Compañía;01;Venta;Categoría;;;;2026-04-01;1286;1005;78,15;
+Facilidad;Compañía;01;Venta;Categoría;;;;2026-05-01;1045;822;78,66;
+Facilidad;Compañía;01;Venta;Categoría;;;;2026-06-01;1019;812;79,69;
+Facilidad;Compañía;01;Venta;Categoría;;;;2026-07-01;1543;1207;78,22;
+Facilidad;Compañía;01;Venta;Categoría;;;;2026-08-01;915;719;78,58;
+Facilidad;Compañía;01;Venta;Categoría;;;;2026-09-01;1194;973;81,49;
+Facilidad;Compañía;01;Venta;Categoría;;;;2026-10-01;1836;1493;81,32;
+Facilidad;Compañía;01;Venta;Categoría;;;;2026-11-01;1891;1575;83,29;
+Facilidad;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-01-01;103;82;79,61;Sí
+Facilidad;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-02-01;179;136;75,98;Sí
+Facilidad;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-03-01;125;92;73,60;Sí
+Facilidad;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-04-01;261;205;78,54;Sí
+Facilidad;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-05-01;213;179;84,04;Sí
+Facilidad;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-06-01;260;208;80,00;Sí
+Facilidad;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-07-01;452;359;79,42;Sí
+Facilidad;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-08-01;379;304;80,21;Sí
+Facilidad;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-09-01;391;308;78,77;Sí
+Facilidad;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-10-01;648;493;76,08;Sí
+Facilidad;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-11-01;322;255;79,19;Sí
+Facilidad;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-01-01;4288;3462;80,74;Sí
+Facilidad;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-02-01;291;239;82,13;Sí
+Facilidad;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-03-01;341;261;76,54;Sí
+Facilidad;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-04-01;820;636;77,56;Sí
+Facilidad;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-05-01;629;488;77,58;Sí
+Facilidad;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-06-01;556;431;77,52;Sí
+Facilidad;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-07-01;891;663;74,41;Sí
+Facilidad;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-08-01;423;311;73,52;Sí
+Facilidad;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-09-01;441;344;78,00;Sí
+Facilidad;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-10-01;573;436;76,09;Sí
+Facilidad;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;Esfuerzo Cliente Recarga/compra de Paquetes;Qualtrics;2026-11-01;453;323;71,30;Sí
+Facilidad;Compañía;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-01-01;206;175;84,95;Sí
+Facilidad;Compañía;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-02-01;206;171;83,01;Sí
+Facilidad;Compañía;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-03-01;202;161;79,70;Sí
+Facilidad;Compañía;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-04-01;205;164;80,00;Sí
+Facilidad;Compañía;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-05-01;203;155;76,35;Sí
+Facilidad;Compañía;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-06-01;203;173;85,22;Sí
+Facilidad;Compañía;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-07-01;200;185;92,50;Sí
+Facilidad;Compañía;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-08-01;113;104;92,04;Sí
+Facilidad;Compañía;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-09-01;113;104;92,04;Sí
+Facilidad;Compañía;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-10-01;348;326;93,68;Sí
+Facilidad;Compañía;01;Venta;Estudio;Streaming;;Telefonico / Todo;2026-11-01;864;778;90,05;Sí
+Facilidad;Compañía;01;Venta;Estudio;Compra Fijo Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-09-01;122;103;84,43;Sí
+Facilidad;Compañía;01;Venta;Estudio;Compra Fijo Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-10-01;134;118;88,06;Sí
+Facilidad;Compañía;01;Venta;Estudio;Compra Fijo Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-11-01;121;103;85,12;Sí
+Facilidad;Compañía;01;Venta;Estudio;Compra Movil Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-09-01;127;114;89,76;Sí
+Facilidad;Compañía;01;Venta;Estudio;Compra Movil Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-10-01;133;120;90,23;Sí
+Facilidad;Compañía;01;Venta;Estudio;Compra Movil Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-11-01;131;116;88,55;Sí
+Facilidad;Compañía;02;Migración;Categoría;;;;2026-01-01;1232;872;70,78;
+Facilidad;Compañía;02;Migración;Categoría;;;;2026-02-01;994;643;64,69;
+Facilidad;Compañía;02;Migración;Categoría;;;;2026-03-01;944;589;62,39;
+Facilidad;Compañía;02;Migración;Categoría;;;;2026-04-01;719;478;66,48;
+Facilidad;Compañía;02;Migración;Categoría;;;;2026-05-01;638;369;57,84;
+Facilidad;Compañía;02;Migración;Categoría;;;;2026-06-01;745;375;50,34;
+Facilidad;Compañía;02;Migración;Categoría;;;;2026-07-01;838;435;51,91;
+Facilidad;Compañía;02;Migración;Categoría;;;;2026-08-01;900;469;52,11;
+Facilidad;Compañía;02;Migración;Categoría;;;;2026-09-01;573;340;59,34;
+Facilidad;Compañía;02;Migración;Categoría;;;;2026-10-01;575;409;71,13;
+Facilidad;Compañía;02;Migración;Categoría;;;;2026-11-01;1023;766;74,88;
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-01-01;1228;868;70,68;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-02-01;988;639;64,68;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-03-01;936;585;62,50;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-04-01;715;474;66,29;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-05-01;638;369;57,84;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-06-01;719;361;50,21;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-07-01;836;433;51,79;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-08-01;898;467;52,00;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-09-01;571;338;59,19;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-10-01;569;405;71,18;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Qualtrics cruce visitas;2026-11-01;972;738;75,93;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-01-01;4;4;100,00;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-02-01;6;4;66,67;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-03-01;8;4;50,00;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-04-01;4;4;100,00;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-06-01;26;14;53,85;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-07-01;2;2;100,00;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-08-01;2;2;100,00;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-09-01;2;2;100,00;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-10-01;6;4;66,67;Sí
+Facilidad;Compañía;02;Migración;Estudio;CR Cliente migrado UMC;Nuevo;Qualtrics;2026-11-01;51;28;54,90;Sí
+Facilidad;Compañía;03;Visita;Categoría;;;;2026-01-01;7656;5682;74,22;
+Facilidad;Compañía;03;Visita;Categoría;;;;2026-02-01;6724;4697;69,85;
+Facilidad;Compañía;03;Visita;Categoría;;;;2026-03-01;7021;5031;71,66;
+Facilidad;Compañía;03;Visita;Categoría;;;;2026-04-01;7635;5366;70,28;
+Facilidad;Compañía;03;Visita;Categoría;;;;2026-05-01;7696;5180;67,31;
+Facilidad;Compañía;03;Visita;Categoría;;;;2026-06-01;7062;4406;62,39;
+Facilidad;Compañía;03;Visita;Categoría;;;;2026-07-01;7616;4438;58,27;
+Facilidad;Compañía;03;Visita;Categoría;;;;2026-08-01;8031;4801;59,78;
+Facilidad;Compañía;03;Visita;Categoría;;;;2026-09-01;5315;3349;63,01;
+Facilidad;Compañía;03;Visita;Categoría;;;;2026-10-01;4502;2702;60,02;
+Facilidad;Compañía;03;Visita;Categoría;;;;2026-11-01;8203;5655;68,94;
+Facilidad;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-01-01;7408;5495;74,18;Sí
+Facilidad;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-02-01;6444;4503;69,88;Sí
+Facilidad;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-03-01;6786;4867;71,72;Sí
+Facilidad;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-04-01;7366;5186;70,40;Sí
+Facilidad;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-05-01;7478;5026;67,21;Sí
+Facilidad;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-06-01;6818;4252;62,36;Sí
+Facilidad;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-07-01;7350;4277;58,19;Sí
+Facilidad;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-08-01;7738;4583;59,23;Sí
+Facilidad;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-09-01;5014;3164;63,10;Sí
+Facilidad;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-10-01;4150;2461;59,30;Sí
+Facilidad;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;Esfuerzo Mantenimiento y OT Posventa;Qualtrics/Telefonico sin migrado;2026-11-01;7944;5471;68,87;Sí
+Facilidad;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-01-01;248;187;75,40;Sí
+Facilidad;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-02-01;280;194;69,29;Sí
+Facilidad;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-03-01;235;164;69,79;Sí
+Facilidad;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-04-01;269;180;66,91;Sí
+Facilidad;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-05-01;218;154;70,64;Sí
+Facilidad;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-06-01;244;154;63,11;Sí
+Facilidad;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-07-01;266;161;60,53;Sí
+Facilidad;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-08-01;293;218;74,40;Sí
+Facilidad;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-09-01;301;185;61,46;Sí
+Facilidad;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-10-01;352;241;68,47;Sí
+Facilidad;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;Nuevo;Qualtrics;2026-11-01;259;184;71,04;Sí
+Facilidad;Compañía;04;Soporte;Categoría;;;;2026-01-01;1324;522;39,43;
+Facilidad;Compañía;04;Soporte;Categoría;;;;2026-02-01;1266;478;37,76;
+Facilidad;Compañía;04;Soporte;Categoría;;;;2026-03-01;1507;532;35,30;
+Facilidad;Compañía;04;Soporte;Categoría;;;;2026-04-01;1426;526;36,89;
+Facilidad;Compañía;04;Soporte;Categoría;;;;2026-05-01;1334;437;32,76;
+Facilidad;Compañía;04;Soporte;Categoría;;;;2026-06-01;1654;543;32,83;
+Facilidad;Compañía;04;Soporte;Categoría;;;;2026-07-01;1755;557;31,74;
+Facilidad;Compañía;04;Soporte;Categoría;;;;2026-08-01;1724;571;33,12;
+Facilidad;Compañía;04;Soporte;Categoría;;;;2026-09-01;3804;1544;40,59;
+Facilidad;Compañía;04;Soporte;Categoría;;;;2026-10-01;793;314;39,60;
+Facilidad;Compañía;04;Soporte;Categoría;;;;2026-11-01;1231;435;35,34;
+Facilidad;Compañía;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-01-01;1324;522;39,43;Sí
+Facilidad;Compañía;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-02-01;1266;478;37,76;Sí
+Facilidad;Compañía;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-03-01;1507;532;35,30;Sí
+Facilidad;Compañía;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-04-01;1426;526;36,89;Sí
+Facilidad;Compañía;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-05-01;1334;437;32,76;Sí
+Facilidad;Compañía;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-06-01;1654;543;32,83;Sí
+Facilidad;Compañía;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-07-01;1755;557;31,74;Sí
+Facilidad;Compañía;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-08-01;1724;571;33,12;Sí
+Facilidad;Compañía;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-09-01;3804;1544;40,59;Sí
+Facilidad;Compañía;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-10-01;793;314;39,60;Sí
+Facilidad;Compañía;04;Soporte;Estudio;Hogar_Soporte y Falla Masiva;Esfuerzo Soporte y Fallas Masivas;Qualtrics;2026-11-01;1231;435;35,34;Sí
+Facilidad;Compañía;05;Factura y pago;Categoría;;;;2026-01-01;1515;1201;79,27;
+Facilidad;Compañía;05;Factura y pago;Categoría;;;;2026-02-01;1709;1376;80,51;
+Facilidad;Compañía;05;Factura y pago;Categoría;;;;2026-03-01;1711;1368;79,95;
+Facilidad;Compañía;05;Factura y pago;Categoría;;;;2026-04-01;1522;1212;79,63;
+Facilidad;Compañía;05;Factura y pago;Categoría;;;;2026-05-01;1476;1166;79,00;
+Facilidad;Compañía;05;Factura y pago;Categoría;;;;2026-06-01;1423;1098;77,16;
+Facilidad;Compañía;05;Factura y pago;Categoría;;;;2026-07-01;1361;1096;80,53;
+Facilidad;Compañía;05;Factura y pago;Categoría;;;;2026-08-01;874;709;81,12;
+Facilidad;Compañía;05;Factura y pago;Categoría;;;;2026-09-01;1124;916;81,49;
+Facilidad;Compañía;05;Factura y pago;Categoría;;;;2026-10-01;1077;976;90,62;
+Facilidad;Compañía;05;Factura y pago;Categoría;;;;2026-11-01;2266;2007;88,57;
+Facilidad;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-01-01;753;568;75,43;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-02-01;847;657;77,57;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-03-01;837;642;76,70;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-04-01;704;537;76,28;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-05-01;661;502;75,95;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-06-01;702;520;74,07;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-07-01;676;506;74,85;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-08-01;408;312;76,47;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-09-01;564;437;77,48;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-10-01;565;503;89,03;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-11-01;1154;992;85,96;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-01-01;762;633;83,07;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-02-01;862;719;83,41;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-03-01;874;726;83,07;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-04-01;818;675;82,52;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-05-01;815;664;81,47;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-06-01;721;578;80,17;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-07-01;685;590;86,13;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-08-01;466;397;85,19;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-09-01;560;479;85,54;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-10-01;512;473;92,38;Sí
+Facilidad;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefonico /Contenido y pago | Telefónico;2026-11-01;1112;1015;91,28;Sí
+Facilidad;Compañía;06;Atención asistida;Categoría;;;;2026-01-01;427972;304030;71,04;
+Facilidad;Compañía;06;Atención asistida;Categoría;;;;2026-02-01;386265;274464;71,06;
+Facilidad;Compañía;06;Atención asistida;Categoría;;;;2026-03-01;340417;236872;69,58;
+Facilidad;Compañía;06;Atención asistida;Categoría;;;;2026-04-01;320656;222167;69,29;
+Facilidad;Compañía;06;Atención asistida;Categoría;;;;2026-05-01;309862;217965;70,34;
+Facilidad;Compañía;06;Atención asistida;Categoría;;;;2026-06-01;302878;207134;68,39;
+Facilidad;Compañía;06;Atención asistida;Categoría;;;;2026-07-01;297633;205076;68,90;
+Facilidad;Compañía;06;Atención asistida;Categoría;;;;2026-08-01;296100;206823;69,85;
+Facilidad;Compañía;06;Atención asistida;Categoría;;;;2026-09-01;310336;223066;71,88;
+Facilidad;Compañía;06;Atención asistida;Categoría;;;;2026-10-01;347561;252577;72,67;
+Facilidad;Compañía;06;Atención asistida;Categoría;;;;2026-11-01;297544;218455;73,42;
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-01-01;306096;213986;69,91;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-02-01;280300;196280;70,02;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-03-01;233824;160973;68,84;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-04-01;218090;148304;68,00;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-05-01;203965;140745;69,00;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-06-01;201099;134447;66,86;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-07-01;200652;134184;66,87;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-08-01;196038;131770;67,22;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-09-01;203475;139748;68,68;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-10-01;231690;163212;70,44;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;Esfuerzo para comunicarse al Callcenter;Tablero Humberto;2026-11-01;187132;132611;70,86;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-01-01;80886;62571;77,36;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-02-01;71888;54557;75,89;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-03-01;77896;58109;74,60;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-04-01;78016;58530;75,02;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-05-01;79057;60011;75,91;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-06-01;71548;54483;76,15;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-07-01;70936;53696;75,70;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-08-01;76098;58782;77,25;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-09-01;85422;68212;79,85;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-10-01;96486;76301;79,08;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;Esfuerzo para recibir solucion en WhatsApp;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-11-01;88943;71028;79,86;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-01-01;8542;4359;51,03;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-02-01;3309;1597;48,26;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-03-01;10495;5229;49,82;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-04-01;8244;3958;48,01;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-05-01;9129;4801;52,59;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-06-01;13980;6878;49,20;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-07-01;8449;4827;57,13;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-08-01;7679;4888;63,65;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-09-01;4619;3230;69,93;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-10-01;2586;1429;55,26;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMM;Esfuerzo para comunicarse a la linea de atencion;;2026-11-01;6370;3602;56,55;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo CAV;;;2026-11-01;696;695;99,86;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-01-01;31131;22184;71,26;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-02-01;29793;21347;71,65;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-03-01;16319;11528;70,64;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-04-01;14616;10374;70,98;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-05-01;15041;10826;71,98;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-06-01;13639;9815;71,96;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-07-01;15570;11076;71,14;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-08-01;14242;10050;70,57;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-09-01;14857;10562;71,09;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-10-01;14180;9961;70,25;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Telefónico;2026-11-01;12221;8889;72,74;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-01-01;1294;919;71,02;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-02-01;975;683;70,05;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-03-01;1231;824;66,94;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-04-01;1275;882;69,18;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-05-01;1794;1247;69,51;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-06-01;1596;1153;72,24;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-07-01;1603;1168;72,86;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-08-01;1691;1238;73,21;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-09-01;1623;1199;73,88;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-10-01;2269;1574;69,37;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Telefónico;2026-11-01;2001;1520;75,96;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-01-01;23;11;47,83;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-03-01;652;209;32,06;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-04-01;415;119;28,67;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-05-01;876;335;38,24;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-06-01;1016;358;35,24;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-07-01;423;125;29,55;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-08-01;352;95;26,99;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-09-01;340;115;33,82;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-10-01;350;100;28,57;Sí
+Facilidad;Compañía;06;Atención asistida;Estudio;IVR UMC;Esfuerzo para comunicarse a la linea de atencion;Tablero humberto;2026-11-01;181;110;60,77;Sí
+Facilidad;Compañía;07;Atención digital;Categoría;;;;2026-01-01;54974;43192;78,57;
+Facilidad;Compañía;07;Atención digital;Categoría;;;;2026-02-01;61180;48345;79,02;
+Facilidad;Compañía;07;Atención digital;Categoría;;;;2026-03-01;68774;53472;77,75;
+Facilidad;Compañía;07;Atención digital;Categoría;;;;2026-04-01;62279;47684;76,57;
+Facilidad;Compañía;07;Atención digital;Categoría;;;;2026-05-01;59740;45729;76,55;
+Facilidad;Compañía;07;Atención digital;Categoría;;;;2026-06-01;58098;43923;75,60;
+Facilidad;Compañía;07;Atención digital;Categoría;;;;2026-07-01;58859;43688;74,22;
+Facilidad;Compañía;07;Atención digital;Categoría;;;;2026-08-01;42062;30582;72,71;
+Facilidad;Compañía;07;Atención digital;Categoría;;;;2026-09-01;75049;57111;76,10;
+Facilidad;Compañía;07;Atención digital;Categoría;;;;2026-10-01;88936;67133;75,48;
+Facilidad;Compañía;07;Atención digital;Categoría;;;;2026-11-01;81441;63654;78,16;
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-01-01;39109;30053;76,84;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-02-01;45933;35853;78,05;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-03-01;49832;38524;77,31;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-04-01;45173;34134;75,56;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-05-01;44219;33682;76,17;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-06-01;43976;33056;75,17;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-07-01;44228;32776;74,11;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-08-01;28096;19941;70,97;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-09-01;59459;44292;74,49;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-10-01;63509;46017;72,46;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;Esfuerzo para recibir solucion en Mi Claro;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-11-01;55794;42237;75,70;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-01-01;13418;11358;84,65;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-02-01;12564;10512;83,67;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-03-01;16352;13066;79,90;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-04-01;14859;11836;79,66;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-05-01;13392;10565;78,89;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-06-01;12039;9343;77,61;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-07-01;12566;9479;75,43;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-08-01;12109;9321;76,98;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-09-01;14277;11886;83,25;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-10-01;23361;19697;84,32;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;Esfuerzo para recibir solucion en WhatsApp Bot;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-11-01;24147;20413;84,54;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-01-01;889;652;73,34;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-02-01;740;553;74,73;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-03-01;900;664;73,78;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-04-01;851;626;73,56;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-05-01;837;594;70,97;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-06-01;771;580;75,23;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-07-01;786;563;71,63;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-08-01;721;551;76,42;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-09-01;610;427;70,00;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-10-01;814;576;70,76;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-11-01;649;456;70,26;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-01-01;290;217;74,83;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-02-01;314;215;68,47;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-03-01;268;198;73,88;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-04-01;275;203;73,82;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-05-01;280;193;68,93;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-06-01;204;158;77,45;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-07-01;187;138;73,80;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-08-01;176;120;68,18;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-09-01;158;116;73,42;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-10-01;347;228;65,71;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-11-01;227;164;72,25;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-01-01;1268;912;71,92;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-02-01;1629;1212;74,40;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-03-01;1422;1020;71,73;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-04-01;1121;885;78,95;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-05-01;1012;695;68,68;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-06-01;1108;786;70,94;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-07-01;1092;732;67,03;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-08-01;960;649;67,60;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-09-01;545;390;71,56;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-10-01;905;615;67,96;Sí
+Facilidad;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-11-01;624;384;61,54;Sí
+Satisfacción;UMM;01;Venta;Categoría;;;;2026-01-01;745;482;64,70;
+Satisfacción;UMM;01;Venta;Categoría;;;;2026-02-01;728;443;60,85;
+Satisfacción;UMM;01;Venta;Categoría;;;;2026-03-01;716;422;58,94;
+Satisfacción;UMM;01;Venta;Categoría;;;;2026-04-01;1392;801;57,54;
+Satisfacción;UMM;01;Venta;Categoría;;;;2026-05-01;1120;664;59,29;
+Satisfacción;UMM;01;Venta;Categoría;;;;2026-06-01;1102;657;59,62;
+Satisfacción;UMM;01;Venta;Categoría;;;;2026-07-01;1679;949;56,52;
+Satisfacción;UMM;01;Venta;Categoría;;;;2026-08-01;588;388;65,99;
+Satisfacción;UMM;01;Venta;Categoría;;;;2026-09-01;1930;1510;78,24;
+Satisfacción;UMM;01;Venta;Categoría;;;;2026-10-01;2329;1675;71,92;
+Satisfacción;UMM;01;Venta;Categoría;;;;2026-11-01;877;619;70,58;
+Satisfacción;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-01-01;131;91;69,47;Sí
+Satisfacción;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-02-01;217;137;63,13;Sí
+Satisfacción;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-03-01;151;93;61,59;Sí
+Satisfacción;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-04-01;322;191;59,32;Sí
+Satisfacción;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-05-01;244;168;68,85;Sí
+Satisfacción;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-06-01;305;192;62,95;Sí
+Satisfacción;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-07-01;536;361;67,35;Sí
+Satisfacción;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-08-01;78;117;150,00;Sí
+Satisfacción;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-09-01;405;300;74,07;Sí
+Satisfacción;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-10-01;671;465;69,30;Sí
+Satisfacción;UMM;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-11-01;329;240;72,95;Sí
+Satisfacción;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-01-01;408;245;60,05;Sí
+Satisfacción;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-02-01;305;161;52,79;Sí
+Satisfacción;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-03-01;363;192;52,89;Sí
+Satisfacción;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-04-01;865;462;53,41;Sí
+Satisfacción;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-05-01;673;362;53,79;Sí
+Satisfacción;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-06-01;594;304;51,18;Sí
+Satisfacción;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-07-01;943;432;45,81;Sí
+Satisfacción;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-08-01;397;182;45,84;Sí
+Satisfacción;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-09-01;481;251;52,18;Sí
+Satisfacción;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-10-01;614;251;40,88;Sí
+Satisfacción;UMM;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-11-01;246;142;57,72;Sí
+Satisfacción;UMM;01;Venta;Estudio;Streaming;;Telefónico;2026-01-01;206;146;70,87;Sí
+Satisfacción;UMM;01;Venta;Estudio;Streaming;;Telefónico;2026-02-01;206;145;70,39;Sí
+Satisfacción;UMM;01;Venta;Estudio;Streaming;;Telefónico;2026-03-01;202;137;67,82;Sí
+Satisfacción;UMM;01;Venta;Estudio;Streaming;;Telefónico;2026-04-01;205;148;72,20;Sí
+Satisfacción;UMM;01;Venta;Estudio;Streaming;;Telefónico;2026-05-01;203;134;66,01;Sí
+Satisfacción;UMM;01;Venta;Estudio;Streaming;;Telefónico;2026-06-01;203;161;79,31;Sí
+Satisfacción;UMM;01;Venta;Estudio;Streaming;;Telefónico;2026-07-01;200;156;78,00;Sí
+Satisfacción;UMM;01;Venta;Estudio;Streaming;;Telefónico;2026-08-01;113;89;78,76;Sí
+Satisfacción;UMM;01;Venta;Estudio;Streaming;;Telefónico;2026-09-01;1044;959;91,86;Sí
+Satisfacción;UMM;01;Venta;Estudio;Streaming;;Telefónico;2026-10-01;1044;959;91,86;Sí
+Satisfacción;UMM;01;Venta;Estudio;Streaming;;Telefónico;2026-11-01;302;237;78,48;Sí
+Satisfacción;UMM;02;Migración;Categoría;;;;2026-01-01;1277;1010;79,09;
+Satisfacción;UMM;02;Migración;Categoría;;;;2026-02-01;1035;770;74,40;
+Satisfacción;UMM;02;Migración;Categoría;;;;2026-03-01;979;751;76,71;
+Satisfacción;UMM;02;Migración;Categoría;;;;2026-04-01;750;581;77,47;
+Satisfacción;UMM;02;Migración;Categoría;;;;2026-05-01;659;473;71,78;
+Satisfacción;UMM;02;Migración;Categoría;;;;2026-06-01;738;486;65,85;
+Satisfacción;UMM;02;Migración;Categoría;;;;2026-07-01;866;588;67,90;
+Satisfacción;UMM;02;Migración;Categoría;;;;2026-08-01;936;619;66,13;
+Satisfacción;UMM;02;Migración;Categoría;;;;2026-09-01;588;420;71,43;
+Satisfacción;UMM;02;Migración;Categoría;;;;2026-10-01;683;461;67,50;
+Satisfacción;UMM;02;Migración;Categoría;;;;2026-11-01;993;793;79,86;
+Satisfacción;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-01-01;1277;1010;79,09;Sí
+Satisfacción;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-02-01;1035;770;74,40;Sí
+Satisfacción;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-03-01;979;751;76,71;Sí
+Satisfacción;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-04-01;750;581;77,47;Sí
+Satisfacción;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-05-01;659;473;71,78;Sí
+Satisfacción;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-06-01;738;486;65,85;Sí
+Satisfacción;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-07-01;866;588;67,90;Sí
+Satisfacción;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-08-01;936;619;66,13;Sí
+Satisfacción;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-09-01;588;420;71,43;Sí
+Satisfacción;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-10-01;683;461;67,50;Sí
+Satisfacción;UMM;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-11-01;993;793;79,86;Sí
+Satisfacción;UMM;03;Visita;Categoría;;;;2026-01-01;7599;6265;82,45;
+Satisfacción;UMM;03;Visita;Categoría;;;;2026-02-01;6632;5337;80,47;
+Satisfacción;UMM;03;Visita;Categoría;;;;2026-03-01;6959;5638;81,02;
+Satisfacción;UMM;03;Visita;Categoría;;;;2026-04-01;7588;6176;81,39;
+Satisfacción;UMM;03;Visita;Categoría;;;;2026-05-01;7629;5835;76,48;
+Satisfacción;UMM;03;Visita;Categoría;;;;2026-06-01;7000;5066;72,37;
+Satisfacción;UMM;03;Visita;Categoría;;;;2026-07-01;7599;5284;69,54;
+Satisfacción;UMM;03;Visita;Categoría;;;;2026-08-01;8064;5527;68,54;
+Satisfacción;UMM;03;Visita;Categoría;;;;2026-09-01;7468;5617;75,21;
+Satisfacción;UMM;03;Visita;Categoría;;;;2026-10-01;8020;5921;73,83;
+Satisfacción;UMM;03;Visita;Categoría;;;;2026-11-01;8165;6172;75,59;
+Satisfacción;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-01-01;7599;6265;82,45;Sí
+Satisfacción;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-02-01;6632;5337;80,47;Sí
+Satisfacción;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-03-01;6959;5638;81,02;Sí
+Satisfacción;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-04-01;7588;6176;81,39;Sí
+Satisfacción;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-05-01;7629;5835;76,48;Sí
+Satisfacción;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-06-01;7000;5066;72,37;Sí
+Satisfacción;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-07-01;7599;5284;69,54;Sí
+Satisfacción;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-08-01;8064;5527;68,54;Sí
+Satisfacción;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-09-01;7468;5617;75,21;Sí
+Satisfacción;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-10-01;8020;5921;73,83;Sí
+Satisfacción;UMM;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-11-01;8165;6172;75,59;Sí
+Satisfacción;UMM;04;Soporte;Categoría;;;;2026-01-01;5947;4086;68,71;
+Satisfacción;UMM;04;Soporte;Categoría;;;;2026-02-01;5609;3855;68,73;
+Satisfacción;UMM;04;Soporte;Categoría;;;;2026-03-01;5917;4088;69,09;
+Satisfacción;UMM;04;Soporte;Categoría;;;;2026-04-01;5645;3971;70,35;
+Satisfacción;UMM;04;Soporte;Categoría;;;;2026-05-01;5729;4094;71,46;
+Satisfacción;UMM;04;Soporte;Categoría;;;;2026-06-01;5212;3746;71,87;
+Satisfacción;UMM;04;Soporte;Categoría;;;;2026-07-01;5111;3715;72,69;
+Satisfacción;UMM;04;Soporte;Categoría;;;;2026-08-01;4385;3338;76,12;
+Satisfacción;UMM;04;Soporte;Categoría;;;;2026-09-01;11188;8656;77,37;
+Satisfacción;UMM;04;Soporte;Categoría;;;;2026-10-01;10882;8300;76,27;
+Satisfacción;UMM;04;Soporte;Categoría;;;;2026-11-01;21216;15092;71,13;
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-01-01;5754;3665;63,69;No
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-02-01;5500;3530;64,18;No
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-03-01;5706;3581;62,76;No
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-04-01;5672;3604;63,54;No
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-05-01;5686;3561;62,63;No
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-06-01;5215;3305;63,37;No
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-07-01;5029;3067;60,99;No
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-08-01;4036;2469;61,17;No
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-09-01;10778;7195;66,76;No
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-10-01;10593;7138;67,38;No
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-11-01;10578;7062;66,76;Sí
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-01-01;5947;4086;68,71;Sí
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-02-01;5609;3855;68,73;Sí
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-03-01;5917;4088;69,09;Sí
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-04-01;5645;3971;70,35;Sí
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-05-01;5729;4094;71,46;Sí
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-06-01;5212;3746;71,87;Sí
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-07-01;5111;3715;72,69;Sí
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-08-01;4385;3338;76,12;Sí
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-09-01;11188;8656;77,37;Sí
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-10-01;10882;8300;76,27;Sí
+Satisfacción;UMM;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-11-01;10638;8030;75,48;Sí
+Satisfacción;UMM;05;Factura y pago;Categoría;;;;2026-01-01;1212;933;76,98;
+Satisfacción;UMM;05;Factura y pago;Categoría;;;;2026-02-01;1406;1097;78,02;
+Satisfacción;UMM;05;Factura y pago;Categoría;;;;2026-03-01;1407;1110;78,89;
+Satisfacción;UMM;05;Factura y pago;Categoría;;;;2026-04-01;1222;945;77,33;
+Satisfacción;UMM;05;Factura y pago;Categoría;;;;2026-05-01;1209;937;77,50;
+Satisfacción;UMM;05;Factura y pago;Categoría;;;;2026-06-01;1116;866;77,60;
+Satisfacción;UMM;05;Factura y pago;Categoría;;;;2026-07-01;1106;877;79,29;
+Satisfacción;UMM;05;Factura y pago;Categoría;;;;2026-08-01;753;580;77,03;
+Satisfacción;UMM;05;Factura y pago;Categoría;;;;2026-09-01;1622;1201;74,04;
+Satisfacción;UMM;05;Factura y pago;Categoría;;;;2026-10-01;1618;1267;78,31;
+Satisfacción;UMM;05;Factura y pago;Categoría;;;;2026-11-01;1628;1292;79,36;
+Satisfacción;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefónico;2026-01-01;605;434;71,74;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefónico;2026-02-01;703;511;72,69;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefónico;2026-03-01;703;527;74,96;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefónico;2026-04-01;611;441;72,18;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefónico;2026-05-01;604;445;73,68;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefónico;2026-06-01;554;403;72,74;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefónico;2026-07-01;550;414;75,27;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefónico;2026-08-01;346;251;72,54;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefónico;2026-09-01;810;589;72,72;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefónico;2026-10-01;814;630;77,40;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Hogar_Entendimiento factura;;Telefónico;2026-11-01;824;639;77,55;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefónico;2026-01-01;607;499;82,21;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefónico;2026-02-01;703;586;83,36;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefónico;2026-03-01;704;583;82,81;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefónico;2026-04-01;611;504;82,49;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefónico;2026-05-01;605;492;81,32;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefónico;2026-06-01;562;463;82,38;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefónico;2026-07-01;556;463;83,27;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefónico;2026-08-01;407;329;80,84;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefónico;2026-09-01;812;612;75,37;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefónico;2026-10-01;804;637;79,23;Sí
+Satisfacción;UMM;05;Factura y pago;Estudio;Movil_Entendimiento factura;;Telefónico;2026-11-01;804;653;81,22;Sí
+Satisfacción;UMM;06;Atención asistida;Categoría;;;;2026-01-01;480269;422347;87,94;
+Satisfacción;UMM;06;Atención asistida;Categoría;;;;2026-02-01;444082;387842;87,34;
+Satisfacción;UMM;06;Atención asistida;Categoría;;;;2026-03-01;376689;329665;87,52;
+Satisfacción;UMM;06;Atención asistida;Categoría;;;;2026-04-01;359148;315293;87,79;
+Satisfacción;UMM;06;Atención asistida;Categoría;;;;2026-05-01;347732;305306;87,80;
+Satisfacción;UMM;06;Atención asistida;Categoría;;;;2026-06-01;334920;294354;87,89;
+Satisfacción;UMM;06;Atención asistida;Categoría;;;;2026-07-01;332677;291936;87,75;
+Satisfacción;UMM;06;Atención asistida;Categoría;;;;2026-08-01;340325;300932;88,42;
+Satisfacción;UMM;06;Atención asistida;Categoría;;;;2026-09-01;360608;321162;89,06;
+Satisfacción;UMM;06;Atención asistida;Categoría;;;;2026-10-01;411954;369840;89,78;
+Satisfacción;UMM;06;Atención asistida;Categoría;;;;2026-11-01;346634;312127;90,05;
+Satisfacción;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-01-01;409782;360086;87,87;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-02-01;381612;333221;87,32;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-03-01;316610;277865;87,76;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-04-01;297476;261483;87,90;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-05-01;278737;245365;88,03;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-06-01;273314;239990;87,81;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-07-01;271295;238129;87,77;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-08-01;262189;231070;88,13;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-09-01;272919;241865;88,62;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-10-01;312027;279246;89,49;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-11-01;252454;226523;89,73;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-01-01;70487;62261;88,33;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-02-01;62470;54621;87,44;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-03-01;60079;51800;86,22;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-04-01;61672;53810;87,25;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-05-01;68995;59941;86,88;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-06-01;61606;54364;88,24;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-07-01;61382;53807;87,66;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-08-01;78136;69862;89,41;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-09-01;87689;79297;90,43;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-10-01;99927;90594;90,66;Sí
+Satisfacción;UMM;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-11-01;94180;85604;90,89;Sí
+Satisfacción;UMM;07;Atención digital;Categoría;;;;2026-01-01;71154;59968;84,28;
+Satisfacción;UMM;07;Atención digital;Categoría;;;;2026-02-01;65288;54704;83,79;
+Satisfacción;UMM;07;Atención digital;Categoría;;;;2026-03-01;73968;60932;82,38;
+Satisfacción;UMM;07;Atención digital;Categoría;;;;2026-04-01;67563;54943;81,32;
+Satisfacción;UMM;07;Atención digital;Categoría;;;;2026-05-01;65702;53287;81,10;
+Satisfacción;UMM;07;Atención digital;Categoría;;;;2026-06-01;63453;50942;80,28;
+Satisfacción;UMM;07;Atención digital;Categoría;;;;2026-07-01;64496;51105;79,24;
+Satisfacción;UMM;07;Atención digital;Categoría;;;;2026-08-01;45881;35683;77,77;
+Satisfacción;UMM;07;Atención digital;Categoría;;;;2026-09-01;83130;66866;80,44;
+Satisfacción;UMM;07;Atención digital;Categoría;;;;2026-10-01;100020;80180;80,16;
+Satisfacción;UMM;07;Atención digital;Categoría;;;;2026-11-01;94209;76408;81,10;
+Satisfacción;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-01-01;56733;47246;83,28;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-02-01;51794;42918;82,86;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-03-01;56338;46259;82,11;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-04-01;51119;41218;80,63;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-05-01;50088;40595;81,05;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-06-01;49526;39707;80,17;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-07-01;50356;39878;79,19;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-08-01;32342;24928;77,08;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-09-01;67283;53247;79,14;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-10-01;72276;55804;77,21;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-11-01;65750;51394;78,17;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-01-01;14421;12722;88,22;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-02-01;13494;11786;87,34;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-03-01;17630;14673;83,23;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-04-01;16444;13725;83,47;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-05-01;15614;12692;81,29;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-06-01;13927;11235;80,67;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-07-01;14140;11227;79,40;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-08-01;13539;10755;79,44;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-09-01;15847;13619;85,94;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-10-01;27744;24376;87,86;Sí
+Satisfacción;UMM;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-11-01;28459;25014;87,89;Sí
+Satisfacción;UMM;;;Total;;;;2026-01-01;568203;495091;87,13;
+Satisfacción;UMM;;;Total;;;;2026-02-01;524780;454048;86,52;
+Satisfacción;UMM;;;Total;;;;2026-03-01;466635;402606;86,28;
+Satisfacción;UMM;;;Total;;;;2026-04-01;443308;382710;86,33;
+Satisfacción;UMM;;;Total;;;;2026-05-01;429780;370596;86,23;
+Satisfacción;UMM;;;Total;;;;2026-06-01;413541;356117;86,11;
+Satisfacción;UMM;;;Total;;;;2026-07-01;413534;354454;85,71;
+Satisfacción;UMM;;;Total;;;;2026-08-01;400932;347067;86,57;
+Satisfacción;UMM;;;Total;;;;2026-09-01;466534;405432;86,90;
+Satisfacción;UMM;;;Total;;;;2026-10-01;535506;467644;87,33;
+Satisfacción;UMM;;;Total;;;;2026-11-01;473722;412503;87,08;
+Satisfacción;UMC;01;Venta;Categoría;;;;2026-09-01;249;223;89,56;
+Satisfacción;UMC;01;Venta;Categoría;;;;2026-10-01;267;236;88,39;
+Satisfacción;UMC;01;Venta;Categoría;;;;2026-11-01;252;208;82,54;
+Satisfacción;UMC;01;Venta;Estudio;Compra Fijo Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-09-01;122;110;90,16;Sí
+Satisfacción;UMC;01;Venta;Estudio;Compra Fijo Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-10-01;134;121;90,30;Sí
+Satisfacción;UMC;01;Venta;Estudio;Compra Fijo Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-11-01;121;96;79,34;Sí
+Satisfacción;UMC;01;Venta;Estudio;Compra Movil Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-09-01;127;113;88,98;Sí
+Satisfacción;UMC;01;Venta;Estudio;Compra Movil Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-10-01;133;115;86,47;Sí
+Satisfacción;UMC;01;Venta;Estudio;Compra Movil Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-11-01;131;112;85,50;Sí
+Satisfacción;UMC;02;Migración;Categoría;;;;2026-01-01;4;2;50,00;
+Satisfacción;UMC;02;Migración;Categoría;;;;2026-02-01;4;2;50,00;
+Satisfacción;UMC;02;Migración;Categoría;;;;2026-03-01;6;4;66,67;
+Satisfacción;UMC;02;Migración;Categoría;;;;2026-04-01;8;4;50,00;
+Satisfacción;UMC;02;Migración;Categoría;;;;2026-05-01;4;4;100,00;
+Satisfacción;UMC;02;Migración;Categoría;;;;2026-06-01;2;2;100,00;
+Satisfacción;UMC;02;Migración;Categoría;;;;2026-07-01;58;40;68,97;
+Satisfacción;UMC;02;Migración;Categoría;;;;2026-08-01;2;2;100,00;
+Satisfacción;UMC;02;Migración;Categoría;;;;2026-09-01;4;4;100,00;
+Satisfacción;UMC;02;Migración;Categoría;;;;2026-10-01;6;2;33,33;
+Satisfacción;UMC;02;Migración;Categoría;;;;2026-11-01;52;44;84,62;
+Satisfacción;UMC;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-01-01;4;2;50,00;Sí
+Satisfacción;UMC;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-02-01;4;2;50,00;Sí
+Satisfacción;UMC;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-03-01;6;4;66,67;Sí
+Satisfacción;UMC;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-04-01;8;4;50,00;Sí
+Satisfacción;UMC;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-05-01;4;4;100,00;Sí
+Satisfacción;UMC;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-06-01;2;2;100,00;Sí
+Satisfacción;UMC;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-07-01;58;40;68,97;Sí
+Satisfacción;UMC;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-08-01;2;2;100,00;Sí
+Satisfacción;UMC;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-09-01;4;4;100,00;Sí
+Satisfacción;UMC;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-10-01;6;2;33,33;Sí
+Satisfacción;UMC;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-11-01;52;44;84,62;Sí
+Satisfacción;UMC;03;Visita;Categoría;;;;2026-01-01;262;205;78,24;
+Satisfacción;UMC;03;Visita;Categoría;;;;2026-02-01;290;229;78,97;
+Satisfacción;UMC;03;Visita;Categoría;;;;2026-03-01;263;211;80,23;
+Satisfacción;UMC;03;Visita;Categoría;;;;2026-04-01;288;223;77,43;
+Satisfacción;UMC;03;Visita;Categoría;;;;2026-05-01;243;191;78,60;
+Satisfacción;UMC;03;Visita;Categoría;;;;2026-06-01;272;206;75,74;
+Satisfacción;UMC;03;Visita;Categoría;;;;2026-07-01;284;210;73,94;
+Satisfacción;UMC;03;Visita;Categoría;;;;2026-08-01;321;263;81,93;
+Satisfacción;UMC;03;Visita;Categoría;;;;2026-09-01;315;239;75,87;
+Satisfacción;UMC;03;Visita;Categoría;;;;2026-10-01;369;289;78,32;
+Satisfacción;UMC;03;Visita;Categoría;;;;2026-11-01;280;222;79,29;
+Satisfacción;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-01-01;262;205;78,24;Sí
+Satisfacción;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-02-01;290;229;78,97;Sí
+Satisfacción;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-03-01;263;211;80,23;Sí
+Satisfacción;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-04-01;288;223;77,43;Sí
+Satisfacción;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-05-01;243;191;78,60;Sí
+Satisfacción;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-06-01;272;206;75,74;Sí
+Satisfacción;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-07-01;284;210;73,94;Sí
+Satisfacción;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-08-01;321;263;81,93;Sí
+Satisfacción;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-09-01;315;239;75,87;Sí
+Satisfacción;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-10-01;369;289;78,32;Sí
+Satisfacción;UMC;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-11-01;280;222;79,29;Sí
+Satisfacción;UMC;04;Soporte;Categoría;;;;2026-09-01;606;486;80,20;
+Satisfacción;UMC;04;Soporte;Categoría;;;;2026-10-01;614;483;78,66;
+Satisfacción;UMC;04;Soporte;Categoría;;;;2026-11-01;728;584;80,22;
+Satisfacción;UMC;04;Soporte;Estudio;Zonas tecnicas Movil Pyme;;;2026-09-01;870;639;73,45;No
+Satisfacción;UMC;04;Soporte;Estudio;Zonas tecnicas Movil Pyme;;;2026-10-01;522;390;74,71;No
+Satisfacción;UMC;04;Soporte;Estudio;Zonas tecnicas Movil Pyme;;;2026-11-01;849;614;72,32;No
+Satisfacción;UMC;04;Soporte;Estudio;Zonas tecnicas Fijo Pyme;;;2026-09-01;606;486;80,20;Sí
+Satisfacción;UMC;04;Soporte;Estudio;Zonas tecnicas Fijo Pyme;;;2026-10-01;614;483;78,66;Sí
+Satisfacción;UMC;04;Soporte;Estudio;Zonas tecnicas Fijo Pyme;;;2026-11-01;728;584;80,22;Sí
+Satisfacción;UMC;05;Factura y pago;Categoría;;;;2026-01-01;832;573;68,87;
+Satisfacción;UMC;05;Factura y pago;Categoría;;;;2026-02-01;836;583;69,74;
+Satisfacción;UMC;05;Factura y pago;Categoría;;;;2026-03-01;826;597;72,28;
+Satisfacción;UMC;05;Factura y pago;Categoría;;;;2026-04-01;808;547;67,70;
+Satisfacción;UMC;05;Factura y pago;Categoría;;;;2026-05-01;731;526;71,96;
+Satisfacción;UMC;05;Factura y pago;Categoría;;;;2026-06-01;824;576;69,90;
+Satisfacción;UMC;05;Factura y pago;Categoría;;;;2026-07-01;692;469;67,77;
+Satisfacción;UMC;05;Factura y pago;Categoría;;;;2026-08-01;336;238;70,83;
+Satisfacción;UMC;05;Factura y pago;Categoría;;;;2026-09-01;626;551;88,02;
+Satisfacción;UMC;05;Factura y pago;Categoría;;;;2026-10-01;526;462;87,83;
+Satisfacción;UMC;05;Factura y pago;Categoría;;;;2026-11-01;638;477;74,76;
+Satisfacción;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-01-01;405;276;68,15;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-02-01;391;239;61,13;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-03-01;365;244;66,85;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-04-01;252;145;57,54;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-05-01;157;97;61,78;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-06-01;393;242;61,58;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-07-01;341;225;65,98;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-08-01;173;114;65,90;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-09-01;318;270;84,91;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-10-01;316;274;86,71;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-11-01;330;234;70,91;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-01-01;427;297;69,56;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-02-01;445;344;77,30;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-03-01;461;353;76,57;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-04-01;556;402;72,30;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-05-01;574;429;74,74;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-06-01;431;334;77,49;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-07-01;351;244;69,52;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-08-01;163;124;76,07;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-09-01;308;281;91,23;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-10-01;210;188;89,52;Sí
+Satisfacción;UMC;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-11-01;308;243;78,90;Sí
+Satisfacción;UMC;06;Atención asistida;Categoría;;;;2026-01-01;47478;42511;89,54;
+Satisfacción;UMC;06;Atención asistida;Categoría;;;;2026-02-01;45785;41333;90,28;
+Satisfacción;UMC;06;Atención asistida;Categoría;;;;2026-03-01;26098;23148;88,70;
+Satisfacción;UMC;06;Atención asistida;Categoría;;;;2026-04-01;23204;20457;88,16;
+Satisfacción;UMC;06;Atención asistida;Categoría;;;;2026-05-01;24388;21662;88,82;
+Satisfacción;UMC;06;Atención asistida;Categoría;;;;2026-06-01;22228;19946;89,73;
+Satisfacción;UMC;06;Atención asistida;Categoría;;;;2026-07-01;24918;22205;89,11;
+Satisfacción;UMC;06;Atención asistida;Categoría;;;;2026-08-01;23106;20463;88,56;
+Satisfacción;UMC;06;Atención asistida;Categoría;;;;2026-09-01;24995;21920;87,70;
+Satisfacción;UMC;06;Atención asistida;Categoría;;;;2026-10-01;24082;21295;88,43;
+Satisfacción;UMC;06;Atención asistida;Categoría;;;;2026-11-01;20472;18494;90,34;
+Satisfacción;UMC;06;Atención asistida;Estudio;Operativo CAV;Contacto servicio al cliente;Telefónico;2026-09-01;378;248;65,61;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Operativo CAV;Contacto servicio al cliente;Telefónico;2026-10-01;360;210;58,33;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-01-01;46136;41445;89,83;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-02-01;44766;40533;90,54;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-03-01;24807;22174;89,39;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-04-01;21873;19420;88,79;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-05-01;22587;20179;89,34;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-06-01;20557;18542;90,20;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-07-01;23257;20808;89,47;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-08-01;21337;18942;88,78;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-09-01;22934;20231;88,21;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-10-01;21355;19129;89,58;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-11-01;18314;16594;90,61;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-01-01;1342;1066;79,43;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-02-01;1019;800;78,51;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-03-01;1291;974;75,45;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-04-01;1331;1037;77,91;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-05-01;1801;1483;82,34;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-06-01;1671;1404;84,02;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-07-01;1661;1397;84,11;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-08-01;1769;1521;85,98;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-09-01;1683;1441;85,62;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-10-01;2367;1956;82,64;Sí
+Satisfacción;UMC;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-11-01;2158;1900;88,04;Sí
+Satisfacción;UMC;07;Atención digital;Categoría;;;;2026-01-01;2647;2021;76,35;
+Satisfacción;UMC;07;Atención digital;Categoría;;;;2026-02-01;2878;2104;73,11;
+Satisfacción;UMC;07;Atención digital;Categoría;;;;2026-03-01;2855;2159;75,62;
+Satisfacción;UMC;07;Atención digital;Categoría;;;;2026-04-01;2331;1739;74,60;
+Satisfacción;UMC;07;Atención digital;Categoría;;;;2026-05-01;2358;1687;71,54;
+Satisfacción;UMC;07;Atención digital;Categoría;;;;2026-06-01;2294;1692;73,76;
+Satisfacción;UMC;07;Atención digital;Categoría;;;;2026-07-01;2275;1665;73,19;
+Satisfacción;UMC;07;Atención digital;Categoría;;;;2026-08-01;2024;1502;74,21;
+Satisfacción;UMC;07;Atención digital;Categoría;;;;2026-09-01;2223;1632;73,41;
+Satisfacción;UMC;07;Atención digital;Categoría;;;;2026-10-01;2300;1644;71,48;
+Satisfacción;UMC;07;Atención digital;Categoría;;;;2026-11-01;1661;1162;69,96;
+Satisfacción;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-01-01;970;741;76,39;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-02-01;834;554;66,43;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-03-01;1043;782;74,98;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-04-01;987;766;77,61;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-05-01;943;690;73,17;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-06-01;886;692;78,10;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-07-01;914;669;73,19;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-08-01;823;632;76,79;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-09-01;1014;721;71,10;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-10-01;928;669;72,09;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-11-01;744;527;70,83;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-01-01;409;309;75,55;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-02-01;415;293;70,60;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-03-01;390;290;74,36;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-04-01;381;277;72,70;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-05-01;403;269;66,75;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-06-01;300;214;71,33;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-07-01;269;205;76,21;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-08-01;241;163;67,63;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-09-01;344;250;72,67;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-10-01;467;320;68,52;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-11-01;303;220;72,61;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-01-01;1268;971;76,58;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-02-01;1629;1257;77,16;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-03-01;1422;1087;76,44;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-04-01;963;696;72,27;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-05-01;1012;728;71,94;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-06-01;1108;786;70,94;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-07-01;1092;791;72,44;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-08-01;960;707;73,65;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-09-01;865;661;76,42;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-10-01;905;655;72,38;Sí
+Satisfacción;UMC;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-11-01;614;415;67,59;Sí
+Satisfacción;UMC;;;Total;;;;2026-01-01;51223;45312;88,46;
+Satisfacción;UMC;;;Total;;;;2026-02-01;49793;44251;88,87;
+Satisfacción;UMC;;;Total;;;;2026-03-01;30048;26119;86,92;
+Satisfacción;UMC;;;Total;;;;2026-04-01;26639;22970;86,23;
+Satisfacción;UMC;;;Total;;;;2026-05-01;27724;24070;86,82;
+Satisfacción;UMC;;;Total;;;;2026-06-01;25620;22422;87,52;
+Satisfacción;UMC;;;Total;;;;2026-07-01;28227;24589;87,11;
+Satisfacción;UMC;;;Total;;;;2026-08-01;25789;22468;87,12;
+Satisfacción;UMC;;;Total;;;;2026-09-01;29018;25055;86,34;
+Satisfacción;UMC;;;Total;;;;2026-10-01;28164;24411;86,67;
+Satisfacción;UMC;;;Total;;;;2026-11-01;24083;21191;87,99;
+Satisfacción;Compañía;;;Total;;;;2026-01-01;619426;540403;87,24;
+Satisfacción;Compañía;;;Total;;;;2026-02-01;574573;498299;86,73;
+Satisfacción;Compañía;;;Total;;;;2026-03-01;496683;428725;86,32;
+Satisfacción;Compañía;;;Total;;;;2026-04-01;469947;405680;86,32;
+Satisfacción;Compañía;;;Total;;;;2026-05-01;457504;394666;86,27;
+Satisfacción;Compañía;;;Total;;;;2026-06-01;439161;378539;86,20;
+Satisfacción;Compañía;;;Total;;;;2026-07-01;441761;379043;85,80;
+Satisfacción;Compañía;;;Total;;;;2026-08-01;426721;369535;86,60;
+Satisfacción;Compañía;;;Total;;;;2026-09-01;495552;430487;86,87;
+Satisfacción;Compañía;;;Total;;;;2026-10-01;563670;492055;87,29;
+Satisfacción;Compañía;;;Total;;;;2026-11-01;497805;433694;87,12;
+Satisfacción;Compañía;01;Venta;Categoría;;;;2026-01-01;745;482;64,70;
+Satisfacción;Compañía;01;Venta;Categoría;;;;2026-02-01;728;443;60,85;
+Satisfacción;Compañía;01;Venta;Categoría;;;;2026-03-01;716;422;58,94;
+Satisfacción;Compañía;01;Venta;Categoría;;;;2026-04-01;1392;801;57,54;
+Satisfacción;Compañía;01;Venta;Categoría;;;;2026-05-01;1120;664;59,29;
+Satisfacción;Compañía;01;Venta;Categoría;;;;2026-06-01;1102;657;59,62;
+Satisfacción;Compañía;01;Venta;Categoría;;;;2026-07-01;1679;949;56,52;
+Satisfacción;Compañía;01;Venta;Categoría;;;;2026-08-01;588;388;65,99;
+Satisfacción;Compañía;01;Venta;Categoría;;;;2026-09-01;2179;1733;79,53;
+Satisfacción;Compañía;01;Venta;Categoría;;;;2026-10-01;2596;1911;73,61;
+Satisfacción;Compañía;01;Venta;Categoría;;;;2026-11-01;1129;827;73,25;
+Satisfacción;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-01-01;131;91;69,47;Sí
+Satisfacción;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-02-01;217;137;63,13;Sí
+Satisfacción;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-03-01;151;93;61,59;Sí
+Satisfacción;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-04-01;322;191;59,32;Sí
+Satisfacción;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-05-01;244;168;68,85;Sí
+Satisfacción;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-06-01;305;192;62,95;Sí
+Satisfacción;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-07-01;536;361;67,35;Sí
+Satisfacción;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-08-01;78;117;150,00;Sí
+Satisfacción;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-09-01;405;300;74,07;Sí
+Satisfacción;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-10-01;671;465;69,30;Sí
+Satisfacción;Compañía;01;Venta;Estudio;CJM fijo compra;;Qualtrics;2026-11-01;329;240;72,95;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-01-01;408;245;60,05;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-02-01;305;161;52,79;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-03-01;363;192;52,89;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-04-01;865;462;53,41;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-05-01;673;362;53,79;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-06-01;594;304;51,18;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-07-01;943;432;45,81;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-08-01;397;182;45,84;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-09-01;481;251;52,18;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-10-01;614;251;40,88;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Móvil_Recarga/Compra Paquetes Prepago;;Qualtrics;2026-11-01;246;142;57,72;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Streaming;;Telefónico;2026-01-01;206;146;70,87;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Streaming;;Telefónico;2026-02-01;206;145;70,39;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Streaming;;Telefónico;2026-03-01;202;137;67,82;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Streaming;;Telefónico;2026-04-01;205;148;72,20;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Streaming;;Telefónico;2026-05-01;203;134;66,01;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Streaming;;Telefónico;2026-06-01;203;161;79,31;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Streaming;;Telefónico;2026-07-01;200;156;78,00;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Streaming;;Telefónico;2026-08-01;113;89;78,76;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Streaming;;Telefónico;2026-09-01;1044;959;91,86;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Streaming;;Telefónico;2026-10-01;1044;959;91,86;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Streaming;;Telefónico;2026-11-01;302;237;78,48;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Compra Fijo Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-09-01;122;110;90,16;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Compra Fijo Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-10-01;134;121;90,30;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Compra Fijo Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-11-01;121;96;79,34;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Compra Movil Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-09-01;127;113;88,98;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Compra Movil Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-10-01;133;115;86,47;Sí
+Satisfacción;Compañía;01;Venta;Estudio;Compra Movil Pyme;Esfuerzo para programar la visita de instalación;Telefónico;2026-11-01;131;112;85,50;Sí
+Satisfacción;Compañía;02;Migración;Categoría;;;;2026-01-01;1281;1012;79,00;
+Satisfacción;Compañía;02;Migración;Categoría;;;;2026-02-01;1039;772;74,30;
+Satisfacción;Compañía;02;Migración;Categoría;;;;2026-03-01;985;755;76,65;
+Satisfacción;Compañía;02;Migración;Categoría;;;;2026-04-01;758;585;77,18;
+Satisfacción;Compañía;02;Migración;Categoría;;;;2026-05-01;663;477;71,95;
+Satisfacción;Compañía;02;Migración;Categoría;;;;2026-06-01;740;488;65,95;
+Satisfacción;Compañía;02;Migración;Categoría;;;;2026-07-01;924;628;67,97;
+Satisfacción;Compañía;02;Migración;Categoría;;;;2026-08-01;938;621;66,20;
+Satisfacción;Compañía;02;Migración;Categoría;;;;2026-09-01;592;424;71,62;
+Satisfacción;Compañía;02;Migración;Categoría;;;;2026-10-01;689;463;67,20;
+Satisfacción;Compañía;02;Migración;Categoría;;;;2026-11-01;1045;837;80,10;
+Satisfacción;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-01-01;1277;1010;79,09;Sí
+Satisfacción;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-02-01;1035;770;74,40;Sí
+Satisfacción;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-03-01;979;751;76,71;Sí
+Satisfacción;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-04-01;750;581;77,47;Sí
+Satisfacción;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-05-01;659;473;71,78;Sí
+Satisfacción;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-06-01;738;486;65,85;Sí
+Satisfacción;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-07-01;866;588;67,90;Sí
+Satisfacción;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-08-01;936;619;66,13;Sí
+Satisfacción;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-09-01;588;420;71,43;Sí
+Satisfacción;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-10-01;683;461;67,50;Sí
+Satisfacción;Compañía;02;Migración;Estudio;CR Cliente migrado UMM;;Telefónico;2026-11-01;993;793;79,86;Sí
+Satisfacción;Compañía;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-01-01;4;2;50,00;Sí
+Satisfacción;Compañía;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-02-01;4;2;50,00;Sí
+Satisfacción;Compañía;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-03-01;6;4;66,67;Sí
+Satisfacción;Compañía;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-04-01;8;4;50,00;Sí
+Satisfacción;Compañía;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-05-01;4;4;100,00;Sí
+Satisfacción;Compañía;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-06-01;2;2;100,00;Sí
+Satisfacción;Compañía;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-07-01;58;40;68,97;Sí
+Satisfacción;Compañía;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-08-01;2;2;100,00;Sí
+Satisfacción;Compañía;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-09-01;4;4;100,00;Sí
+Satisfacción;Compañía;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-10-01;6;2;33,33;Sí
+Satisfacción;Compañía;02;Migración;Estudio;Cliente Migrado UMC;;Qualtrics;2026-11-01;52;44;84,62;Sí
+Satisfacción;Compañía;03;Visita;Categoría;;;;2026-01-01;7861;6470;82,31;
+Satisfacción;Compañía;03;Visita;Categoría;;;;2026-02-01;6922;5566;80,41;
+Satisfacción;Compañía;03;Visita;Categoría;;;;2026-03-01;7222;5849;80,99;
+Satisfacción;Compañía;03;Visita;Categoría;;;;2026-04-01;7876;6399;81,25;
+Satisfacción;Compañía;03;Visita;Categoría;;;;2026-05-01;7872;6026;76,55;
+Satisfacción;Compañía;03;Visita;Categoría;;;;2026-06-01;7272;5272;72,50;
+Satisfacción;Compañía;03;Visita;Categoría;;;;2026-07-01;7883;5494;69,69;
+Satisfacción;Compañía;03;Visita;Categoría;;;;2026-08-01;8385;5790;69,05;
+Satisfacción;Compañía;03;Visita;Categoría;;;;2026-09-01;7783;5856;75,24;
+Satisfacción;Compañía;03;Visita;Categoría;;;;2026-10-01;8389;6210;74,03;
+Satisfacción;Compañía;03;Visita;Categoría;;;;2026-11-01;8445;6394;75,71;
+Satisfacción;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-01-01;7599;6265;82,45;Sí
+Satisfacción;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-02-01;6632;5337;80,47;Sí
+Satisfacción;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-03-01;6959;5638;81,02;Sí
+Satisfacción;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-04-01;7588;6176;81,39;Sí
+Satisfacción;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-05-01;7629;5835;76,48;Sí
+Satisfacción;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-06-01;7000;5066;72,37;Sí
+Satisfacción;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-07-01;7599;5284;69,54;Sí
+Satisfacción;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-08-01;8064;5527;68,54;Sí
+Satisfacción;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-09-01;7468;5617;75,21;Sí
+Satisfacción;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-10-01;8020;5921;73,83;Sí
+Satisfacción;Compañía;03;Visita;Estudio;Visitas Técnicas_ Inst, Mant, Posv, Trasl;;Tablero Humberto;2026-11-01;8165;6172;75,59;Sí
+Satisfacción;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-01-01;262;205;78,24;Sí
+Satisfacción;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-02-01;290;229;78,97;Sí
+Satisfacción;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-03-01;263;211;80,23;Sí
+Satisfacción;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-04-01;288;223;77,43;Sí
+Satisfacción;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-05-01;243;191;78,60;Sí
+Satisfacción;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-06-01;272;206;75,74;Sí
+Satisfacción;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-07-01;284;210;73,94;Sí
+Satisfacción;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-08-01;321;263;81,93;Sí
+Satisfacción;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-09-01;315;239;75,87;Sí
+Satisfacción;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-10-01;369;289;78,32;Sí
+Satisfacción;Compañía;03;Visita;Estudio;CJM_Fijo Visitas E&N;;Qualtrics;2026-11-01;280;222;79,29;Sí
+Satisfacción;Compañía;04;Soporte;Categoría;;;;2026-01-01;5947;4086;68,71;
+Satisfacción;Compañía;04;Soporte;Categoría;;;;2026-02-01;5609;3855;68,73;
+Satisfacción;Compañía;04;Soporte;Categoría;;;;2026-03-01;5917;4088;69,09;
+Satisfacción;Compañía;04;Soporte;Categoría;;;;2026-04-01;5645;3971;70,35;
+Satisfacción;Compañía;04;Soporte;Categoría;;;;2026-05-01;5729;4094;71,46;
+Satisfacción;Compañía;04;Soporte;Categoría;;;;2026-06-01;5212;3746;71,87;
+Satisfacción;Compañía;04;Soporte;Categoría;;;;2026-07-01;5111;3715;72,69;
+Satisfacción;Compañía;04;Soporte;Categoría;;;;2026-08-01;4385;3338;76,12;
+Satisfacción;Compañía;04;Soporte;Categoría;;;;2026-09-01;11794;9142;77,51;
+Satisfacción;Compañía;04;Soporte;Categoría;;;;2026-10-01;11496;8783;76,40;
+Satisfacción;Compañía;04;Soporte;Categoría;;;;2026-11-01;21944;15676;71,44;
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-01-01;5754;3665;63,69;No
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-02-01;5500;3530;64,18;No
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-03-01;5706;3581;62,76;No
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-04-01;5672;3604;63,54;No
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-05-01;5686;3561;62,63;No
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-06-01;5215;3305;63,37;No
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-07-01;5029;3067;60,99;No
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-08-01;4036;2469;61,17;No
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-09-01;10778;7195;66,76;No
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-10-01;10593;7138;67,38;No
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Hogar;;Telefónico;2026-11-01;10578;7062;66,76;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-01-01;5947;4086;68,71;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-02-01;5609;3855;68,73;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-03-01;5917;4088;69,09;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-04-01;5645;3971;70,35;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-05-01;5729;4094;71,46;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-06-01;5212;3746;71,87;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-07-01;5111;3715;72,69;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-08-01;4385;3338;76,12;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-09-01;11188;8656;77,37;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-10-01;10882;8300;76,27;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Funcionamiento del servicio Movil;;Telefónico;2026-11-01;10638;8030;75,48;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Zonas tecnicas Movil Pyme;;;2026-09-01;870;639;73,45;No
+Satisfacción;Compañía;04;Soporte;Estudio;Zonas tecnicas Movil Pyme;;;2026-10-01;522;390;74,71;No
+Satisfacción;Compañía;04;Soporte;Estudio;Zonas tecnicas Movil Pyme;;;2026-11-01;849;614;72,32;No
+Satisfacción;Compañía;04;Soporte;Estudio;Zonas tecnicas Fijo Pyme;;;2026-09-01;606;486;80,20;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Zonas tecnicas Fijo Pyme;;;2026-10-01;614;483;78,66;Sí
+Satisfacción;Compañía;04;Soporte;Estudio;Zonas tecnicas Fijo Pyme;;;2026-11-01;728;584;80,22;Sí
+Satisfacción;Compañía;05;Factura y pago;Categoría;;;;2026-01-01;2044;1506;73,68;
+Satisfacción;Compañía;05;Factura y pago;Categoría;;;;2026-02-01;2242;1680;74,93;
+Satisfacción;Compañía;05;Factura y pago;Categoría;;;;2026-03-01;2233;1707;76,44;
+Satisfacción;Compañía;05;Factura y pago;Categoría;;;;2026-04-01;2030;1492;73,50;
+Satisfacción;Compañía;05;Factura y pago;Categoría;;;;2026-05-01;1940;1463;75,41;
+Satisfacción;Compañía;05;Factura y pago;Categoría;;;;2026-06-01;1940;1442;74,33;
+Satisfacción;Compañía;05;Factura y pago;Categoría;;;;2026-07-01;1798;1346;74,86;
+Satisfacción;Compañía;05;Factura y pago;Categoría;;;;2026-08-01;1089;818;75,11;
+Satisfacción;Compañía;05;Factura y pago;Categoría;;;;2026-09-01;2248;1752;77,94;
+Satisfacción;Compañía;05;Factura y pago;Categoría;;;;2026-10-01;2144;1729;80,64;
+Satisfacción;Compañía;05;Factura y pago;Categoría;;;;2026-11-01;2266;1769;78,07;
+Satisfacción;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-01-01;1010;710;70,30;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-02-01;1094;750;68,56;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-03-01;1068;771;72,19;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-04-01;863;586;67,90;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-05-01;761;542;71,22;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-06-01;947;645;68,11;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-07-01;891;639;71,72;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-08-01;519;365;70,33;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-09-01;1128;859;76,15;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-10-01;1130;904;80,00;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Hogar_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-11-01;1154;873;75,65;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-01-01;1034;796;76,98;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-02-01;1148;930;81,01;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-03-01;1165;936;80,34;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-04-01;1167;906;77,63;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-05-01;1179;921;78,12;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-06-01;993;797;80,26;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-07-01;907;707;77,95;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-08-01;570;453;79,47;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-09-01;1120;893;79,73;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-10-01;1014;825;81,36;Sí
+Satisfacción;Compañía;05;Factura y pago;Estudio;Movil_Entendimiento factura;Entender el contenido de la factura;Telefónico;2026-11-01;1112;896;80,58;Sí
+Satisfacción;Compañía;06;Atención asistida;Categoría;;;;2026-01-01;527747;464858;88,08;
+Satisfacción;Compañía;06;Atención asistida;Categoría;;;;2026-02-01;489867;429175;87,61;
+Satisfacción;Compañía;06;Atención asistida;Categoría;;;;2026-03-01;402787;352813;87,59;
+Satisfacción;Compañía;06;Atención asistida;Categoría;;;;2026-04-01;382352;335750;87,81;
+Satisfacción;Compañía;06;Atención asistida;Categoría;;;;2026-05-01;372120;326968;87,87;
+Satisfacción;Compañía;06;Atención asistida;Categoría;;;;2026-06-01;357148;314300;88,00;
+Satisfacción;Compañía;06;Atención asistida;Categoría;;;;2026-07-01;357595;314141;87,85;
+Satisfacción;Compañía;06;Atención asistida;Categoría;;;;2026-08-01;363431;321395;88,43;
+Satisfacción;Compañía;06;Atención asistida;Categoría;;;;2026-09-01;385603;343082;88,97;
+Satisfacción;Compañía;06;Atención asistida;Categoría;;;;2026-10-01;436036;391135;89,70;
+Satisfacción;Compañía;06;Atención asistida;Categoría;;;;2026-11-01;367106;330621;90,06;
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-01-01;409782;360086;87,87;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-02-01;381612;333221;87,32;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-03-01;316610;277865;87,76;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-04-01;297476;261483;87,90;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-05-01;278737;245365;88,03;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-06-01;273314;239990;87,81;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-07-01;271295;238129;87,77;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-08-01;262189;231070;88,13;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-09-01;272919;241865;88,62;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-10-01;312027;279246;89,49;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo_Call_Center;;Tablero Humberto;2026-11-01;252454;226523;89,73;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-01-01;70487;62261;88,33;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-02-01;62470;54621;87,44;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-03-01;60079;51800;86,22;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-04-01;61672;53810;87,25;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-05-01;68995;59941;86,88;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-06-01;61606;54364;88,24;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-07-01;61382;53807;87,66;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-08-01;78136;69862;89,41;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-09-01;87689;79297;90,43;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-10-01;99927;90594;90,66;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;WhatsApp Asesor Nuevo;;Qualtrics/ pestaña masivo - digital asistido, en atencion quito las redes sociales facebook , instragram , twiter y microsoft;2026-11-01;94180;85604;90,89;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo CAV;Contacto servicio al cliente;Telefónico;2026-09-01;378;248;65,61;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo CAV;Contacto servicio al cliente;Telefónico;2026-10-01;360;210;58,33;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-01-01;46136;41445;89,83;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-02-01;44766;40533;90,54;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-03-01;24807;22174;89,39;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-04-01;21873;19420;88,79;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-05-01;22587;20179;89,34;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-06-01;20557;18542;90,20;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-07-01;23257;20808;89,47;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-08-01;21337;18942;88,78;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-09-01;22934;20231;88,21;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-10-01;21355;19129;89,58;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Operativo CALL E&N;Esfuerzo para comunicarse al Call Center Empresas y Pymes;Tablero Humberto;2026-11-01;18314;16594;90,61;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-01-01;1342;1066;79,43;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-02-01;1019;800;78,51;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-03-01;1291;974;75,45;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-04-01;1331;1037;77,91;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-05-01;1801;1483;82,34;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-06-01;1671;1404;84,02;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-07-01;1661;1397;84,11;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-08-01;1769;1521;85,98;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-09-01;1683;1441;85,62;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-10-01;2367;1956;82,64;Sí
+Satisfacción;Compañía;06;Atención asistida;Estudio;Digital Asistido E&N;;Tablero Humberto;2026-11-01;2158;1900;88,04;Sí
+Satisfacción;Compañía;07;Atención digital;Categoría;;;;2026-01-01;73801;61989;83,99;
+Satisfacción;Compañía;07;Atención digital;Categoría;;;;2026-02-01;68166;56808;83,34;
+Satisfacción;Compañía;07;Atención digital;Categoría;;;;2026-03-01;76823;63091;82,13;
+Satisfacción;Compañía;07;Atención digital;Categoría;;;;2026-04-01;69894;56682;81,10;
+Satisfacción;Compañía;07;Atención digital;Categoría;;;;2026-05-01;68060;54974;80,77;
+Satisfacción;Compañía;07;Atención digital;Categoría;;;;2026-06-01;65747;52634;80,06;
+Satisfacción;Compañía;07;Atención digital;Categoría;;;;2026-07-01;66771;52770;79,03;
+Satisfacción;Compañía;07;Atención digital;Categoría;;;;2026-08-01;47905;37185;77,62;
+Satisfacción;Compañía;07;Atención digital;Categoría;;;;2026-09-01;85353;68498;80,25;
+Satisfacción;Compañía;07;Atención digital;Categoría;;;;2026-10-01;102320;81824;79,97;
+Satisfacción;Compañía;07;Atención digital;Categoría;;;;2026-11-01;95870;77570;80,91;
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-01-01;56733;47246;83,28;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-02-01;51794;42918;82,86;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-03-01;56338;46259;82,11;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-04-01;51119;41218;80,63;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-05-01;50088;40595;81,05;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-06-01;49526;39707;80,17;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-07-01;50356;39878;79,19;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-08-01;32342;24928;77,08;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-09-01;67283;53247;79,14;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-10-01;72276;55804;77,21;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP/WEB;;"Qualtrics / Pestaña ""Digital"" estudio ""Mi Claro App/web""";2026-11-01;65750;51394;78,17;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-01-01;14421;12722;88,22;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-02-01;13494;11786;87,34;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-03-01;17630;14673;83,23;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-04-01;16444;13725;83,47;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-05-01;15614;12692;81,29;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-06-01;13927;11235;80,67;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-07-01;14140;11227;79,40;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-08-01;13539;10755;79,44;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-09-01;15847;13619;85,94;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-10-01;27744;24376;87,86;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;WhatsApp Bot Nuevo;;"Qualtrics/ pestaña digital , unidad de mercado ""masivo"" estudio ""whatsapp bot""";2026-11-01;28459;25014;87,89;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-01-01;970;741;76,39;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-02-01;834;554;66,43;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-03-01;1043;782;74,98;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-04-01;987;766;77,61;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-05-01;943;690;73,17;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-06-01;886;692;78,10;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-07-01;914;669;73,19;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-08-01;823;632;76,79;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-09-01;1014;721;71,10;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-10-01;928;669;72,09;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal de Pagos Empresas Nuevo;Esfuerzo para realizar el pago;Qualtrics;2026-11-01;744;527;70,83;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-01-01;409;309;75,55;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-02-01;415;293;70,60;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-03-01;390;290;74,36;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-04-01;381;277;72,70;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-05-01;403;269;66,75;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-06-01;300;214;71,33;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-07-01;269;205;76,21;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-08-01;241;163;67,63;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-09-01;344;250;72,67;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-10-01;467;320;68,52;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Portal Mi Claro Empresas;Esfuerzo para usar el portal Mi Claro Empresas;Qualtrics;2026-11-01;303;220;72,61;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-01-01;1268;971;76,58;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-02-01;1629;1257;77,16;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-03-01;1422;1087;76,44;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-04-01;963;696;72,27;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-05-01;1012;728;71,94;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-06-01;1108;786;70,94;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-07-01;1092;791;72,44;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-08-01;960;707;73,65;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-09-01;865;661;76,42;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-10-01;905;655;72,38;Sí
+Satisfacción;Compañía;07;Atención digital;Estudio;Mi Claro APP Empresas;Esfuerzo para usar App Mi Claro Empresas;Qualtrics;2026-11-01;614;415;67,59;Sí
