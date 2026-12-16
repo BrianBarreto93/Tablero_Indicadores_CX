@@ -34,16 +34,14 @@ export function modelo(D, I, seg) {
     if (f.t === 'c') { sumar(cats[f.c], fi); cats[f.c].excel.push([f.s, f.num]); return; }
     const id = 'E' + f.c + '|' + f.k;
     let r = est[id];
-    if (!r) { r = est[id] = fila(id, 'e', f.n, {ci: f.c, k: f.k, largo: [], fuente: []}); cats[f.c].est.push(r); }
+    if (!r) { r = est[id] = fila(id, 'e', f.n, {ci: f.c, k: f.k, largo: []}); cats[f.c].est.push(r); }
     sumar(r, fi);
     if (f.l && r.largo.indexOf(f.l) < 0) r.largo.push(f.l);
-    if (f.f && r.fuente.indexOf(f.f) < 0) r.fuente.push(f.f);
   });
   const presentes = cats.filter((c) => c.partes.length), todas = [total], porId = {};
   presentes.forEach((c) => { todas.push(c); c.est.forEach((e) => { e.cat = c; todas.push(e); }); });
   todas.forEach((r) => {
     porId[r.id] = r;
-    r.celdas = r.partes.map((fi) => I.filas[fi].x);
     r.notas = (pi) => r.partes.reduce((a, fi) => a.concat((porNota[fi] && porNota[fi][pi]) || []), []);
   });
   return {seg, total, cats: presentes, todas, porId};
@@ -82,7 +80,7 @@ export function nombreSel(sel) {
 }
 
 // ------------------------------------------------------------ tabla: total, categorías y sus estudios, con filtros y orden
-// orden = {k: 'num' | 'pct' | 'delta' | 'vol', dir: 1 (mayor primero) | -1}
+// orden = {k: 'num' | 'pct' | 'delta' | 'vol' | 'peso', dir: 1 (mayor primero) | -1} · peso ordena como el volumen (dentro de cada nivel es lo mismo)
 export function tabla(M, st, ms, orden) {
   const ant = anterior(ms), fe = st.est.length ? st.est : null;
   const val = (r) => { const a = enMeses(r.v, ms), b = ant ? enMeses(r.v, ant) : null; return {a, b, d: delta(a, b)}; };

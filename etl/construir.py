@@ -9,6 +9,7 @@ import csv
 import io
 import json
 import os
+import re
 import sys
 from datetime import datetime
 from pathlib import Path
@@ -48,9 +49,41 @@ def embeber_react(plantilla: Path = config.REACT_PLANTILLA, js_ruta: Path = conf
     html = plantilla.read_text(encoding="utf-8")
     if html.count(ETIQUETA) != 1:
         raise ErrorCalidad(f"La plantilla {plantilla.name} debe traer {ETIQUETA} una sola vez.")
-    js = js_ruta.read_text(encoding="utf-8").replace("<", "\\u003c")
+    js = js_ruta.read_text(encoding="utf-8")
+    datos = json.loads(js[js.index("window.DATOS=") + len("window.DATOS="):].rstrip().rstrip(";"))
+    js = a_js(publico(datos)).replace("<", "\\u003c")
     escribir(salida, html.replace(ETIQUETA, "<script>" + js + "</script>"))
     return True
+
+
+# Lo que sale en el HTML no deja ver el archivo de origen (pedido del usuario, 2026-12-16): ni hojas, ni celdas, ni fórmulas,
+# ni la conciliación, ni el bloque de calidad. tablero/datos.js sí guarda todo (lo usan `npm run check` y etl.publicar).
+_FUERA = ("fuente", "calidad", "novedades", "oficial")
+_FUERA_IND = ("hojas", "control", "controlCat", "conc")
+_FUERA_FILA = ("x", "f")
+_NOTA_GENERICA = {"inv": "Dato inválido en este mes.", "pmt": "Más respuestas positivas que encuestas: se deja como viene.",
+                  "ns": "No suma a su categoría este mes.", "cero": "Sin respuestas positivas este mes."}
+
+
+def texto_publico(tipo: str, texto: str) -> str:
+    """Nota sin referencias al origen; si algo queda dudoso, el texto genérico de su tipo."""
+    if tipo in ("fix", "cc"):                        # no se muestran en el tablero (solo el tipo cuenta para las alertas)
+        return ""
+    t = re.sub(r":\s*la fórmula del Excel.*?no lo incluye", "", texto)
+    t = re.sub(r"\s*\([^()]*[!=][^()]*\)", "", t)
+    if re.search(r"excel|hoja|celda|f[óo]rmula|![A-Z]+\d|=", t, re.I):
+        t = _NOTA_GENERICA.get(tipo, "")
+    return t.strip()
+
+
+def publico(datos: dict) -> dict:
+    d = {k: v for k, v in datos.items() if k not in _FUERA}
+    d["indicadores"] = [{
+        **{k: v for k, v in i.items() if k not in _FUERA_IND},
+        "filas": [{k: v for k, v in f.items() if k not in _FUERA_FILA} for f in i["filas"]],
+        "notas": [[a, b, t, texto_publico(t, x)] for a, b, t, x in i["notas"]],
+    } for i in datos["indicadores"]]
+    return d
 
 
 # ------------------------------------------------------------------ datos.js

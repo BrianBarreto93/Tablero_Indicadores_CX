@@ -9,6 +9,30 @@ y CR UMM).
 
 Publicado en https://servidor.lan.qwertylab.dev/umm/Indicadores/Tablero_indicadores.html (red interna, carpeta `Indicadores`).
 
+## Para quien actualiza el tablero (Windows)
+1. Copia la carpeta completa del proyecto a tu equipo (o clónala desde GitHub).
+2. Cada mes, deja el consolidado nuevo (.xlsx) en la carpeta `Inputs\`. Se usa el más reciente: no hace falta borrar el anterior.
+3. Doble clic en **`Actualizar_Tablero.bat`**.
+
+Eso es todo. El `.bat` se encarga de lo demás:
+- **Python**: si el equipo no tiene Python 3.10 o más nuevo, instala Python 3.12 solo para tu usuario, sin permisos de
+  administrador (con `winget` y, si no está, con el instalador de python.org).
+- **Librerías**: arma un Python propio de la carpeta (`.venv-win`) e instala lo que falte de `requirements.txt`. En cada
+  corrida revisa de nuevo (`python -m etl.preparar`) y reinstala si falta algo. Si la red de la empresa inspecciona el tráfico,
+  reintenta con pypi.org como servidor de confianza. Si hay proxy, antes de abrir el `.bat` define
+  `set HTTPS_PROXY=http://usuario:clave@proxy:puerto`.
+- **Carpeta copiada de otro equipo**: si `.venv-win` no funciona, la borra y la vuelve a crear.
+- **Excel abierto**: avisa. Si la lectura falla, cierra el Excel y vuelve a correr.
+- **Resultado**: abre `tablero\Facilidad_Satisfaccion.html`, un solo archivo (datos, diseño y fuente adentro) listo para
+  compartir o subir a Avanza. Si el Excel trae un error que impide leerlo, no cambia nada y el mensaje dice la hoja y la celda.
+- **Publicar en el servidor interno**: solo pregunta si existe un `.env` con las claves (ver `.env.example`).
+
+No hace falta Node: la plantilla del tablero ya viene compilada en `tablero_react/compilado/`. Node solo se usa para cambiar
+el diseño (ver abajo).
+
+El tablero no muestra que la fuente es un Excel: el HTML no lleva hojas, celdas, fórmulas ni la conciliación (eso queda en
+`tablero/datos.js` y en `Outputs/`, que no se comparten).
+
 ## Fuente
 `Inputs/Facilidad y Satisfacción_2027.xlsx`. El ETL toma el .xlsx más reciente de `Inputs/` e ignora los temporales `~$`.
 - Hojas de detalle: `Facilidad Journeys UMM`, `Facilidad Journeys UMC`, `Satisfacción UMM` y `Satisfacción UMC`.
@@ -30,8 +54,7 @@ Publicado en https://servidor.lan.qwertylab.dev/umm/Indicadores/Tablero_indicado
 El resumen de la corrida cuenta los avisos de calidad del Excel y las novedades desde la corrida anterior (el tablero ya
 no los muestra). La corrida no necesita Node, porque la plantilla React ya compilada está en `tablero_react/compilado/`.
 
-En Windows, doble clic en `Ejecutar_tablero.bat`: la primera vez arma su propio Python en `.venv-win`, luego actualiza,
-corre las pruebas y pregunta si publica (necesita un `.env` con las claves SFTP, ver `.env.example`).
+En Windows, doble clic en `Actualizar_Tablero.bat` (ver «Para quien actualiza el tablero»).
 
 Para cambiar el diseño (Node en `~/.local/node/bin`):
 ```bash

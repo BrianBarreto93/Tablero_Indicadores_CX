@@ -313,6 +313,10 @@ export function Dona({x, color = 'var(--rojo)', resto = 'var(--resto)', etq, ver
   const trazo = {cx: c, cy: c, r: rm, fill: 'none', strokeWidth: sw, transform: `rotate(-90 ${c} ${c})`};
   const tr = {duration: 1.1, ease: [0.2, 0.8, 0.2, 1]}, cero = {strokeDasharray: '0 ' + C.toFixed(1), strokeDashoffset: 0};
   const arco = (s) => ({strokeDasharray: Math.max(0, s.f * C - hueco).toFixed(1) + ' ' + C.toFixed(1), strokeDashoffset: -(s.a * C + hueco / 2)});
+  // órbita: aro tenue por fuera del anillo y un cometa que gira sin parar (cola transparente → cabeza en tinta)
+  const ro = R + 3.5, pto = (g) => [c + ro * Math.cos((g * Math.PI) / 180), c + ro * Math.sin((g * Math.PI) / 180)];
+  const cola = pto(-75), cabeza = pto(35);
+  const cometa = 'M' + cola[0].toFixed(1) + ' ' + cola[1].toFixed(1) + 'A' + ro + ' ' + ro + ' 0 0 1 ' + cabeza[0].toFixed(1) + ' ' + cabeza[1].toFixed(1);
   return (
     <div className="dona" ref={ref}>
       <div className="dn-aro" style={{width: 2 * c, height: 2 * c}}>
@@ -321,6 +325,9 @@ export function Dona({x, color = 'var(--rojo)', resto = 'var(--resto)', etq, ver
           {partes.map((s) => <motion.circle key={'t' + s.k} {...trazo} stroke={s.col} strokeOpacity={0.22} initial={cero} animate={arco(s)} transition={tr} />)}
           <defs>
             <clipPath id={uid + 'cl'}><circle cx={c} cy={c} r={R + 1} /></clipPath>
+            <linearGradient id={uid + 'og'} gradientUnits="userSpaceOnUse" x1={cola[0]} y1={cola[1]} x2={cabeza[0]} y2={cabeza[1]}>
+              <stop offset="0" stopColor="var(--ink)" stopOpacity="0" /><stop offset="1" stopColor="var(--ink)" stopOpacity="0.8" />
+            </linearGradient>
             {partes.map((s) => (
               <mask key={s.k} id={uid + s.k} maskUnits="userSpaceOnUse" x="0" y="0" width={2 * c} height={2 * c}>
                 <motion.circle {...trazo} stroke="#fff" initial={cero} animate={arco(s)} transition={tr} />
@@ -332,6 +339,8 @@ export function Dona({x, color = 'var(--rojo)', resto = 'var(--resto)', etq, ver
               <g key={version} className="liquido agita"><path className="ola" d={ola} fill={s.col} style={{'--p': -P + 'px'}} /></g>
             </g>
           ))}
+          <circle className="orb-aro" cx={c} cy={c} r={ro} fill="none" />
+          <g className="orbita"><path d={cometa} fill="none" stroke={`url(#${uid}og)`} strokeWidth="3" strokeLinecap="round" /></g>
         </svg>
         <div className="dn-c"><Cuenta v={x.pct} d={1} suf="%" /><span>{etq}</span></div>
       </div>

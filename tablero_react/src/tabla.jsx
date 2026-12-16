@@ -2,9 +2,9 @@
 // Clic en una fila = foco (la tendencia y el anillo la muestran); clic en el encabezado = ordenar; el cursor sobre un % da el resumen
 // (% del indicador, encuestas y respuestas positivas de ese mes o periodo).
 import {Fragment} from 'react';
-import {f0, fN, mesC, mesL, p1, pp} from './formato.js';
+import {f0, fN, mesC, mesL, p1} from './formato.js';
 import {coincide, enMeses, tabla} from './logica.js';
-import {Info, Marca, SegChips, Spark, Var, useTip} from './ui.jsx';
+import {Marca, SegChips, Spark, Var, useTip} from './ui.jsx';
 
 // tipo de nota del ETL → [clase, rótulo]; «corregido» (fix) y «cambia» (cc) no se muestran (pedido del usuario, 2026-12-16)
 const NOTA = {inv: ['mal', 'dato inválido'], pmt: ['mal', 'revisar'], ns: ['gris', 'no suma'], cero: ['gris', '0 positivos']};
@@ -57,11 +57,7 @@ export function TablaDetalle({c}) {
     <>
       <div className="t">{r.tipo === 'c' ? r.num + ' · ' : ''}{r.nombre}</div>
       {cifras(x.a, unMes ? mesL(per[ms[0]]) : 'periodo')}
-      {x.b && <>{etqAnt}: {p1(x.b.pct)} ({f0(x.b.t)} enc.) · variación <b>{pp(x.d)}</b><br /></>}
-      {r.segs.length > 1 && <span className="nota">Suma de {r.segs.join(' y ')}<br /></span>}
-      {r.largo && r.largo.length > 0 && <span className="nota">En el Excel: «{r.largo.join(' / ')}»<br /></span>}
-      {r.fuente && r.fuente.length > 0 && <span className="nota">Origen: {r.fuente.join(', ')}<br /></span>}
-      <span className="nota">Celda: {r.celdas.join(' · ')}</span>
+      {r.segs.length > 1 && <span className="nota">Suma de {r.segs.join(' y ')}</span>}
     </>
   );
   const fila = (f, peso, g) => {
@@ -99,11 +95,11 @@ export function TablaDetalle({c}) {
         <caption className="sr">Detalle de {I.nombre} por categoría y tipo de estudio, {M.seg}</caption>
         <thead>
           <tr>
-            <th scope="col" className="tj-nom">{ordBtn('num', 'Categoría y tipo de estudio', 'Orden del Excel (numeración 01–07)')}</th>
+            <th scope="col" className="tj-nom">{ordBtn('num', 'Categoría y tipo de estudio', 'Orden de la numeración 01–07')}</th>
             {prev.map((i) => <th key={i} scope="col" className="num tj-prev">% {mesC(per[i])}</th>)}
             <th scope="col" className="num tj-pct">{ordBtn('pct', '% ' + (unMes ? mesC(per[ms[0]]) : 'periodo'), 'Ordenar por % ' + I.corto)}</th>
             <th scope="col" className="num tj-d">{ordBtn('delta', 'Variación', 'Ordenar por variación frente a ' + (etqAnt || 'el periodo anterior'))}</th>
-            <th scope="col" className="tj-peso">Peso <Info>Parte de las encuestas del nivel de arriba: una categoría frente al total; un tipo de estudio frente a su categoría.</Info></th>
+            <th scope="col" className="tj-peso">{ordBtn('peso', 'Peso', 'Ordenar por peso, de mayor a menor o al revés: parte de las encuestas de una categoría frente al total y de un tipo de estudio frente a su categoría')}</th>
             <th scope="col" className="tj-spk">Mes a mes</th>
           </tr>
         </thead>

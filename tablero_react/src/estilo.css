@@ -325,6 +325,10 @@ code{font:600 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:
   .dona .liquido.agita{animation:agita 2.2s ease-in-out both}
 }
 @keyframes ola{to{transform:translateX(var(--p))}}
+.dona .orb-aro{stroke:var(--rojo);stroke-opacity:.2;stroke-width:1.5}
+.dona .orbita{transform-box:view-box;transform-origin:50% 50%}
+@media (prefers-reduced-motion:no-preference){.dona .orbita{animation:orbita 4.5s linear infinite}}
+@keyframes orbita{to{transform:rotate(360deg)}}
 @keyframes agita{10%{transform:rotate(-20deg)}28%{transform:rotate(16deg)}46%{transform:rotate(-11deg)}64%{transform:rotate(7deg)}82%{transform:rotate(-3deg)}}
 .dn-ley{list-style:none;margin:0;padding:0;display:grid;gap:6px}
 .dn-ley li{display:grid;grid-template-columns:12px minmax(0,1fr) auto;gap:0 10px;align-items:baseline;font-size:12.5px}

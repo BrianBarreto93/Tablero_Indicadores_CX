@@ -28,7 +28,7 @@ def main(argv=None):
     if p.returncode:
         log("Las pruebas fallaron: revisa antes de publicar.")
         return 1
-    print("Listo. Para publicar: .venv/bin/python -m etl.publicar")
+    print(f"Listo. Tablero: {config.SALIDA_HTML}")
     return 0
 
 

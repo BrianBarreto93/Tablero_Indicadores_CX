@@ -1,5 +1,22 @@
 # Cambios
 
+## v1.3 · 2026-12-16
+- `Actualizar_Tablero.bat` reemplaza a `Ejecutar_tablero.bat`. Instala Python si falta (solo para el usuario), arma
+  `.venv-win`, instala las librerías que falten (`etl/preparar.py`, con reintento para redes con inspección y soporte de
+  proxy), rehace el entorno si la carpeta viene de otro equipo, revisa la plantilla y el Excel, actualiza, corre las pruebas y
+  abre el tablero. Funciona también desde una unidad de red.
+- El HTML no deja ver que la fuente es un Excel: salen hojas, celdas, fórmulas, conciliación y el bloque de calidad. El
+  resumen al pasar el cursor por un % queda en %, encuestas y positivos. Hay una prueba que falla si vuelve a aparecer.
+- Peso con botón para ordenar de mayor a menor o al revés, en lugar del icono de ayuda.
+- Anillo con órbita: un cometa que gira sin parar alrededor (quieto con movimiento reducido).
+- Ninguna cifra con más de dos decimales (tope en `formato.js`).
+
+## v1.2 · 2026-12-16
+- Mes como el del tablero de Recurrencia: un año con flechas, rejilla de 12 meses, atajos Último · Últimos 3 · año · Todo.
+- Arreglada la línea roja que cruzaba las tarjetas: era el borde de la ola del anillo, que se pintaba fuera de su cuadro.
+- Sin las marcas «corregido» y «cambia» en la tabla. Filas de estudios abiertas en un tono más oscuro. Fondo blanco como el
+  banner.
+
 ## v1.1 · 2026-12-15
 - Menú solo con Facilidad y Satisfacción: salen las vistas Calidad de datos y Guía (el recorrido guiado sigue en **?**).
 - Mes con el aspecto del CR UMM (rótulo arriba y caja con flecha). Segmento elegido en su color: Compañía rojo, UMM azul, UMC

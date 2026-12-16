@@ -1,6 +1,7 @@
 // Formato es-CO (copia propia de este tablero: nada compartido entre tableros)
 const nfs = {};
-export const fN = (x, d = 0) => { if (!nfs[d]) nfs[d] = new Intl.NumberFormat('es-CO', {minimumFractionDigits: d, maximumFractionDigits: d}); return nfs[d].format(x).replace('-', '−'); };
+// nunca más de dos decimales (pedido del usuario, 2026-12-16)
+export const fN = (x, d = 0) => { d = Math.min(2, d); if (!nfs[d]) nfs[d] = new Intl.NumberFormat('es-CO', {minimumFractionDigits: d, maximumFractionDigits: d}); return nfs[d].format(x).replace('-', '−'); };
 export const f0 = (x) => (x == null ? '—' : fN(x, 0));
 export const sgn = (x, d) => (x > 0 ? '+' : '') + fN(x, d);
 export const p1 = (v, d = 1) => (v == null ? '—' : fN(v, d) + ' %');
