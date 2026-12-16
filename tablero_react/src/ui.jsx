@@ -74,7 +74,7 @@ export function Cuenta({v, d = 0, suf}) {
   if (v == null) return <span className="cuenta">—</span>;
   return <span className="cuenta"><span ref={ref}>{fN(v, d)}</span>{suf && <small>{suf}</small>}</span>;
 }
-function CuentaSvg({v, d = 1, suf = ' %', ...props}) {
+function CuentaSvg({v, d = 2, suf = ' %', ...props}) {
   const ref = useRef(null), prev = useRef(v);
   useEffect(() => {
     if (!ref.current) return undefined;
@@ -87,7 +87,7 @@ function CuentaSvg({v, d = 1, suf = ' %', ...props}) {
 
 // ------------------------------------------------------------ variación en píldora (estilo CR). sube = 'bien' | 'neutro'
 // d = diferencia ya calculada; umbral = |d| menor que esto = estable; sig = false → «dentro del margen» (gris)
-export function Var({d, unidad = 'pp', dec = 1, sube = 'bien', umbral = 0, sig = true}) {
+export function Var({d, unidad = 'pp', dec = 2, sube = 'bien', umbral = 0, sig = true}) {
   if (d == null || !isFinite(d)) return <span className="var nada">—</span>;
   const igual = Math.abs(d) < Math.max(umbral, Math.pow(10, -dec) / 2);
   const c = sube === 'neutro' ? 'neutro' : igual || !sig ? 'estable' : d > 0 ? 'sube' : 'baja';
@@ -203,8 +203,11 @@ const tramos = (pts) => {                                     // meses seguidos 
   return out;
 };
 
-// ------------------------------------------------------------ tendencia mensual del %: líneas + franja de encuestas (otro gráfico, mismo eje x)
+// ------------------------------------------------------------ tendencia mensual del %: líneas al frente y encuestas en barras al fondo
 // series = [{k, nombre, color, pts: [{i, v, t, p}]}] · vol = encuestas por mes de la primera serie · clic en un mes = solo ese; Ctrl/Mayús = lo suma
+// Las barras van detrás de las líneas, en el mismo cuadro, con su propia escala: el mes con menos encuestas queda al 25 % del alto
+// de las barras y el de más al 100 %, para que se vea en qué meses suben o bajan (antes, desde 0 y en una franja de 40 px, todas
+// parecían iguales). Cada barra lleva su cifra real (2026-12-16).
 export function Tendencia({series, vol, per, sel, onMes, nmin = 30, alto = 220, version}) {
   const tip = useTip(), ref = useRef(null), W = useAncho(ref, 640), [fuera, setFuera] = useState([]), uid = 'tg' + useId().replace(/[^a-zA-Z0-9]/g, '');
   const vis = series.filter((s) => fuera.indexOf(s.k) < 0 && s.pts.length);
@@ -215,10 +218,11 @@ export function Tendencia({series, vol, per, sel, onMes, nmin = 30, alto = 220, 
   hi = Math.max(Math.min(hi, Math.max(100, Math.ceil(Math.max.apply(null, vs)))), lo + 10);
   const paso = hi - lo > 40 ? 10 : 5, ticks = [];
   for (let t = Math.ceil(lo / paso) * paso; t <= hi; t += paso) ticks.push(t);
-  const n = per.length, ang = W < 520, pl = 44, ix = 18, pr = ang ? 64 : 98, pt = 18, hV = vol ? 40 : 0;
-  const yV0 = pt + alto + 16, yV1 = yV0 + hV, H = (vol ? yV1 : pt + alto) + 26, ancho = W - pl - ix - pr;
+  const n = per.length, ang = W < 520, pl = 44, ix = 18, pr = ang ? 64 : 98, pt = 18, yB = pt + alto, H = yB + 26, ancho = W - pl - ix - pr;
   const X = (i) => pl + ix + (n > 1 ? (i * ancho) / (n - 1) : ancho / 2), Y = (v) => pt + ((hi - v) / (hi - lo)) * alto;
-  const col = n > 1 ? ancho / (n - 1) : ancho, mxV = vol ? Math.max.apply(null, vol.concat([1])) : 1;
+  const col = n > 1 ? ancho / (n - 1) : ancho;
+  const vPos = vol ? vol.filter((v) => v > 0) : [], mnV = vPos.length ? Math.min.apply(null, vPos) : 0, mxV = vPos.length ? Math.max.apply(null, vPos) : 1;
+  const hB = alto * 0.6, altoV = (v) => hB * (mxV > mnV ? 0.25 + (0.75 * (v - mnV)) / (mxV - mnV) : 0.8), bw = Math.min(34, col * 0.6);
   // meses de 3 letras si «ene-26» no cabe (enero lleva el año); con muchos meses, uno sí y otro no (el último siempre)
   const tres = col < 52, salto = col < 24 ? 2 : 1;
   const etqMes = (p, i) => ((n - 1 - i) % salto ? '' : !tres ? mesC(p) : p.slice(4) === '01' && i > 0 ? 'ene ' + p.slice(2, 4) : mesC(p).slice(0, 3));
@@ -264,7 +268,7 @@ export function Tendencia({series, vol, per, sel, onMes, nmin = 30, alto = 220, 
           const on = sel.indexOf(i) >= 0;
           return (
             <g key={p} className={'tm' + (on ? ' on' : '')} onClick={(e) => onMes(i, e.ctrlKey || e.metaKey || e.shiftKey)} {...tip(tipMes(i))}>
-              <rect x={X(i) - col / 2} y={pt - 12} width={col} height={(vol ? yV1 : pt + alto) - pt + 16} rx="10" />
+              <rect x={X(i) - col / 2} y={pt - 12} width={col} height={alto + 16} rx="10" />
               <text x={X(i)} y={H - 7} textAnchor="middle">{etqMes(p, i)}</text>
             </g>
           );
@@ -279,11 +283,12 @@ export function Tendencia({series, vol, per, sel, onMes, nmin = 30, alto = 220, 
         </g>
         {vol && (
           <g className="tm-vol">
-            <text x={pl - 10} y={yV0 + 10} textAnchor="end">Enc.</text>
-            <line x1={pl - 6} x2={W - pr + 8} y1={yV1} y2={yV1} />
             {vol.map((v, i) => v > 0 && (
-              <motion.rect key={per[i]} className={sel.indexOf(i) >= 0 ? 'on' : ''} x={X(i) - Math.min(14, col * 0.28)} width={Math.min(28, col * 0.56)} rx="3"
-                initial={{y: yV1, height: 0}} animate={{y: yV1 - (v / mxV) * hV, height: (v / mxV) * hV}} transition={{duration: 0.7, delay: i * 0.03, ease: [0.2, 0.8, 0.2, 1]}} />
+              <g key={per[i]} className={sel.indexOf(i) >= 0 ? 'on' : ''}>
+                <motion.rect x={X(i) - bw / 2} width={bw} rx="4"
+                  initial={{y: yB, height: 0}} animate={{y: yB - altoV(v), height: altoV(v)}} transition={{duration: 0.7, delay: i * 0.03, ease: [0.2, 0.8, 0.2, 1]}} />
+                {col >= 50 && <motion.text x={X(i)} y={yB - 6} textAnchor="middle" initial={{opacity: 0}} animate={{opacity: 1}} transition={{delay: 0.5 + i * 0.03}}>{f0(v)}</motion.text>}
+              </g>
             ))}
           </g>
         )}
@@ -312,7 +317,7 @@ export function Tendencia({series, vol, per, sel, onMes, nmin = 30, alto = 220, 
                       initial={{opacity: 0, scale: 0}} animate={{opacity: 1, scale: 1}} transition={{delay: 0.35 + j * 0.12 + k * 0.02}} />
                     {conEtq(s, j, p, u) && (
                       <motion.text className={'tm-v' + (on ? ' on' : '')} x={X(p.i)} y={Y(p.v) - 11} textAnchor="middle" style={on || !principal ? {fill: s.color} : undefined}
-                        initial={{opacity: 0}} animate={{opacity: 1}} transition={{delay: 0.6 + k * 0.03}}>{fN(p.v, 1)}</motion.text>
+                        initial={{opacity: 0}} animate={{opacity: 1}} transition={{delay: 0.6 + k * 0.03}}>{fN(p.v, 2)}</motion.text>
                     )}
                   </g>
                 );
@@ -321,7 +326,7 @@ export function Tendencia({series, vol, per, sel, onMes, nmin = 30, alto = 220, 
           );
         })}
         {fin.map(({s, u, y}) => {
-          const w = ang ? 52 : 60;
+          const w = ang ? 62 : 70;
           return (
             <g key={s.k} className="tm-fin">
               <rect x={X(u.i) + 12} y={y - 11} width={w} height="22" rx="11" fill={s.color} />
@@ -330,7 +335,7 @@ export function Tendencia({series, vol, per, sel, onMes, nmin = 30, alto = 220, 
           );
         })}
       </svg>
-      <p className="pista">Punto hueco = menos de {nmin} encuestas{series.length > 1 ? ' · clic en la leyenda para ocultar una serie' : ''}</p>
+      <p className="pista">{vol ? 'Barras al fondo = encuestas del mes (escala propia para ver si suben o bajan) · ' : ''}Punto hueco = menos de {nmin} encuestas{series.length > 1 ? ' · clic en la leyenda para ocultar una serie' : ''}</p>
     </div>
   );
 }
@@ -382,7 +387,7 @@ export function Dona({x, color = 'var(--rojo)', resto = 'var(--resto)', etq, ver
           <circle className="orb-aro" cx={c} cy={c} r={ro} fill="none" />
           <g className="orbita"><path d={cometa} fill="none" stroke={`url(#${uid}og)`} strokeWidth="3" strokeLinecap="round" /></g>
         </svg>
-        <div className="dn-c"><Cuenta v={x.pct} d={1} suf="%" /><span>{etq}</span></div>
+        <div className="dn-c"><Cuenta v={x.pct} d={2} suf="%" /><span>{etq}</span></div>
       </div>
     </div>
   );

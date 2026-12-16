@@ -1,11 +1,11 @@
 // Formato es-CO (copia propia de este tablero: nada compartido entre tableros)
 const nfs = {};
-// nunca más de dos decimales (pedido del usuario, 2026-12-16)
+// nunca más de dos decimales; % y pp van siempre con dos (pedido del usuario, 2026-12-16)
 export const fN = (x, d = 0) => { d = Math.min(2, d); if (!nfs[d]) nfs[d] = new Intl.NumberFormat('es-CO', {minimumFractionDigits: d, maximumFractionDigits: d}); return nfs[d].format(x).replace('-', '−'); };
 export const f0 = (x) => (x == null ? '—' : fN(x, 0));
 export const sgn = (x, d) => (x > 0 ? '+' : '') + fN(x, d);
-export const p1 = (v, d = 1) => (v == null ? '—' : fN(v, d) + ' %');
-export const pp = (v, d = 1) => (v == null ? '—' : sgn(v, d) + ' pp');
+export const p1 = (v, d = 2) => (v == null ? '—' : fN(v, d) + ' %');
+export const pp = (v, d = 2) => (v == null ? '—' : sgn(v, d) + ' pp');
 export const cap = (s) => String(s).charAt(0).toUpperCase() + String(s).slice(1);
 const MES = ['ene', 'feb', 'mar', 'abr', 'may', 'jun', 'jul', 'ago', 'sep', 'oct', 'nov', 'dic'];
 const MESL = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];

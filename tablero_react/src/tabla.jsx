@@ -83,7 +83,7 @@ export function TablaDetalle({c}) {
         {prev.map((i) => { const x = enMeses(r.v, [i]); return <td key={i} className="num tj-prev" {...(x ? tip(resumenMes(r, i)) : {})}>{x ? p1(x.pct) : '—'}</td>; })}
         <td className="num tj-pct" tabIndex={-1} {...tip(resumen(r, f.x))}><b>{a ? p1(a.pct) : <span className="sinm">sin medición</span>}</b></td>
         <td className="num tj-d"><Var d={f.x.d} umbral={D.umbrales.pp} /></td>
-        <td className="tj-peso">{peso != null ? <><span className="ap-b"><i style={{width: Math.min(100, peso * 100) + '%'}} /></span>{peso > 0 && peso < 0.1 ? fN(peso * 100, 1) : fN(peso * 100, 0)} %</> : <span className="nota">—</span>}</td>
+        <td className="tj-peso">{peso != null ? <><span className="ap-b"><i style={{width: Math.min(100, peso * 100) + '%'}} /></span>{fN(peso * 100, 2)} %</> : <span className="nota">—</span>}</td>
         <td className="tj-spk"><Spark pts={pts} n={per.length} sel={ms} alto={26} color={r.tipo === 't' ? 'var(--rojo)' : 'var(--ink-3)'} /></td>
       </tr>
     );

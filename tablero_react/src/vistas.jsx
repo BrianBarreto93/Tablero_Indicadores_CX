@@ -35,10 +35,10 @@ export const NOM_SEG = {'Compañía': 'Compañía', UMM: 'UMM · Masivo', UMC: '
 export const reglas = (D, i, j, per) => (
   <>
     Compara {i != null ? mesL(per[i]) : 'el último mes elegido'} con {j != null ? mesL(per[j]) : 'el mes anterior'} en cada fila de la tabla (total, categorías y tipos de estudio) con {D.umbrales.nMin} encuestas o más en los dos meses.<br />
-    <b>Crítica</b>: baja {fN(D.umbrales.critica, 1)} pp o más y la caída es significativa (prueba z al 95 %).<br />
-    <b>Alta</b>: baja {fN(D.umbrales.alta, 1)} pp o más, significativa.<br />
-    <b>Mejora</b>: sube {fN(D.umbrales.mejora, 1)} pp o más, significativa.<br />
-    <b>En seguimiento</b>: se mueve {fN(D.umbrales.seguimiento, 0)} pp o más sin ser significativa, las encuestas cambian {fN(D.umbrales.volumen * 100, 0)} % o más, o la categoría suma estudios distintos a los del mes anterior.
+    <b>Crítica</b>: baja {fN(D.umbrales.critica, 2)} pp o más y la caída es significativa (prueba z al 95 %).<br />
+    <b>Alta</b>: baja {fN(D.umbrales.alta, 2)} pp o más, significativa.<br />
+    <b>Mejora</b>: sube {fN(D.umbrales.mejora, 2)} pp o más, significativa.<br />
+    <b>En seguimiento</b>: se mueve {fN(D.umbrales.seguimiento, 2)} pp o más sin ser significativa, las encuestas cambian {fN(D.umbrales.volumen * 100, 2)} % o más, o la categoría suma estudios distintos a los del mes anterior.
   </>
 );
 
@@ -114,7 +114,7 @@ export function VistaIndicador({c}) {
         <Panel titulo="Tendencia mensual" className="p-tend"
           sub={<>% {I.positivo.toLowerCase()} de {selF.tipo === 'foco' ? <b>{nombreSel(selF)}</b> : nombre.toLowerCase()} · {NOM_SEG[M.seg]} · clic en un mes para verlo</>}
           der={M.seg === 'Compañía' && I.segs.length > 1 && <Selector id="modo-tend" aria="Líneas" val={modo} set={setModo} ops={[['total', 'Total'], ['seg', 'Por segmento']]} />}>
-          <Tendencia series={series} vol={series.length === 1 ? vol : null} per={per} sel={ms} onMes={onMes} nmin={U.nMin} version={version} alto={250} />
+          <Tendencia series={series} vol={series.length === 1 ? vol : null} per={per} sel={ms} onMes={onMes} nmin={U.nMin} version={version} alto={300} />
         </Panel>
         <Panel titulo={I.nombre + ' de la selección'} className="p-dona"
           sub={<>{selF.tipo === 'foco' ? 'Fila elegida en la tabla' : filtrado ? 'Filtros activos' : 'Total ' + M.seg} · {etqMeses(per, ms)}</>}>
@@ -143,7 +143,7 @@ export function VistaIndicador({c}) {
           <div className="tj-acc">
             <button type="button" className="btn-s" onClick={() => c.setAbiertas(M.cats.map((x) => x.ci))}>Expandir todo</button>
             <button type="button" className="btn-s" onClick={() => c.setAbiertas([])}>Contraer todo</button>
-            <span className="semaforo"><span className="var sube">Sube</span><span className="var estable">Estable ±{fN(U.pp, 0)} pp</span><span className="var baja">Baja</span></span>
+            <span className="semaforo"><span className="var sube">Sube</span><span className="var estable">Estable ±{fN(U.pp, 2)} pp</span><span className="var baja">Baja</span></span>
           </div>
         }>
         <TablaDetalle c={c} />

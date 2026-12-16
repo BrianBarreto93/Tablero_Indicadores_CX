@@ -312,10 +312,10 @@ code{font:600 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:
 .tm-ejes line{stroke:var(--line);stroke-width:1}
 .tm-ejes text{font:700 10.5px var(--f);fill:var(--ink-3)}
 .tm-vol{pointer-events:none}
-.tm-vol rect{fill:var(--ink-3);opacity:.3}
-.tm-vol rect.on{fill:var(--rojo);opacity:.6}
-.tm-vol line{stroke:var(--line-2)}
+.tm-vol rect{fill:var(--ink-3);opacity:.17}
+.tm-vol .on rect{fill:var(--rojo);opacity:.24}
 .tm-vol text{font:700 10px var(--f);fill:var(--ink-3)}
+.tm-vol .on text{fill:var(--rojo-txt)}
 .tm-s,.tm-fin{pointer-events:none}
 .tm-v{font:700 10.5px var(--f);fill:var(--ink-2);paint-order:stroke;stroke:var(--panel);stroke-width:4px;stroke-linejoin:round;pointer-events:none}
 .tm-v.on{font:800 11.5px var(--f)}
@@ -462,8 +462,8 @@ code{font:600 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;padding:
 .rc-aro{stroke:var(--rojo);stroke-width:2;opacity:.5}
 .rc-linea{stroke:#DA291C;stroke-width:4;stroke-linecap:round}
 @media (prefers-reduced-motion:no-preference){
-  .rc-linea{animation:rojo-negro 3.2s ease-in-out infinite}
-  .rc-aro{animation:negro-rojo 3.2s ease-in-out infinite}
+  .rc-linea{animation:rojo-negro 7s ease-in-out infinite}
+  .rc-aro{animation:negro-rojo 7s ease-in-out infinite}
 }
 @media (prefers-reduced-motion:reduce){.rc-aro{opacity:1}}
 [data-theme=dark] .recorre{-webkit-filter:drop-shadow(0 0 2.5px rgba(255,255,255,.95)) drop-shadow(0 0 1px #fff);filter:drop-shadow(0 0 2.5px rgba(255,255,255,.95)) drop-shadow(0 0 1px #fff)}

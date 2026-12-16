@@ -57,7 +57,7 @@ function Recorre({radio}) {
       <rect className="rc-aro" {...caja} />
       {!quieto && (
         <motion.rect className="rc-linea" {...caja} strokeDasharray={tramo.toFixed(1) + ' ' + (L - tramo).toFixed(1)}
-          initial={{strokeDashoffset: 0}} animate={{strokeDashoffset: -L}} transition={{duration: 3.2, ease: 'linear', repeat: Infinity}} />
+          initial={{strokeDashoffset: 0}} animate={{strokeDashoffset: -L}} transition={{duration: 7, ease: 'linear', repeat: Infinity}} />
       )}
     </svg>
   );

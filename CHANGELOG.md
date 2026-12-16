@@ -1,5 +1,12 @@
 # Cambios
 
+## v1.5 · 2026-12-16
+- La línea del recorrido guiado va más lenta (una vuelta y un cambio rojo ↔ negro cada 7 s).
+- Tendencia: las encuestas pasan a barras al fondo, detrás de las líneas, con escala propia (el mes con menos encuestas al
+  25 % del alto de las barras, el de más al 100 %) y la cifra real en cada barra; antes, desde 0 en una franja de 40 px, no se
+  veía en qué meses subían o bajaban. Las etiquetas de la línea quedan al frente.
+- Todos los % y pp con dos decimales (titular, KPI, anillo, tendencia, tabla, peso, alertas, buscador y umbrales).
+
 ## v1.4.1 · 2026-12-16
 - El tutorial ya no muestra barras de desplazamiento: la línea que lo recorre se medía con el borde y quedaba 2 px más
   grande que la tarjeta. Si la tarjeta no cabe (pantallas muy bajas) se desplaza igual, sin barra visible.
