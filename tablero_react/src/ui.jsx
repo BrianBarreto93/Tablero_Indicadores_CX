@@ -1,8 +1,8 @@
 // ui.jsx · piezas visuales: tooltip único, cifra que cuenta, variación en píldora, sparkline, tendencia (líneas con curva
-// suave, área en degradado, cometa, cifra final en píldora y halo), anillo con líquido (del CR UMM), pesas y selector.
+// suave, área en degradado, cometa, cifra final en píldora y halo), anillo con líquido (del CR UMM), tarjeta KPI y selector.
 // Copia propia de este tablero (base FWA / cobranza; anillo y píldoras del CR). Nada compartido entre tableros.
 import {createContext, useContext, useEffect, useId, useRef, useState} from 'react';
-import {animate, motion} from 'motion/react';
+import {animate, motion, useMotionValue, useReducedMotion, useSpring} from 'motion/react';
 import {f0, fN, mesC, mesL, p1, pp, sgn} from './formato.js';
 
 // ------------------------------------------------------------ tooltip único (sigue al cursor; con teclado se ancla al elemento)
@@ -33,6 +33,35 @@ export function Info({children, etq = 'Cómo se calcula'}) {
   return <span className="info" tabIndex={0} role="note" aria-label={etq} {...tip(children)}>?</span>;
 }
 
+// ------------------------------------------------------------ tarjeta KPI con relieve (2026-12-16): entra escalonada, se inclina un poco
+// hacia el cursor y se eleva al pasar, una luz suave sigue al cursor y un brillo la cruza cada vez que cambia el corte (version).
+// Con «reducir movimiento» queda quieta (sin inclinación, brillo ni entrada).
+export function Kpi({i = 0, version, className = '', children, ...props}) {
+  const ref = useRef(null), quieto = useReducedMotion();
+  const rx = useMotionValue(0), ry = useMotionValue(0), muelle = {stiffness: 200, damping: 18};
+  const sx = useSpring(rx, muelle), sy = useSpring(ry, muelle);
+  const mover = (e) => {
+    const el = ref.current;
+    if (!el || quieto) return;
+    const b = el.getBoundingClientRect(), px = (e.clientX - b.left) / b.width, py = (e.clientY - b.top) / b.height;
+    el.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+    el.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+    ry.set((px - 0.5) * 5);
+    rx.set((0.5 - py) * 5);
+  };
+  const salir = () => { rx.set(0); ry.set(0); };
+  return (
+    <motion.div ref={ref} className={'kpi ' + className} style={quieto ? undefined : {rotateX: sx, rotateY: sy, transformPerspective: 900}}
+      initial={quieto ? false : {opacity: 0, y: 22, scale: 0.97}} animate={{opacity: 1, y: 0, scale: 1, transition: {type: 'spring', stiffness: 240, damping: 24, delay: 0.08 + i * 0.09}}}
+      whileHover={quieto ? undefined : {y: -5, transition: {type: 'spring', stiffness: 320, damping: 22}}}
+      onMouseMove={mover} onMouseLeave={salir} {...props}>
+      <span className="kpi-luz" aria-hidden="true" />
+      <span key={version} className="kpi-brillo" aria-hidden="true" style={{animationDelay: (0.35 + i * 0.12) + 's'}} />
+      {children}
+    </motion.div>
+  );
+}
+
 // ------------------------------------------------------------ cifra que cuenta hasta su valor
 export function Cuenta({v, d = 0, suf}) {
   const ref = useRef(null), prev = useRef(0);
@@ -58,14 +87,14 @@ function CuentaSvg({v, d = 1, suf = ' %', ...props}) {
 
 // ------------------------------------------------------------ variación en píldora (estilo CR). sube = 'bien' | 'neutro'
 // d = diferencia ya calculada; umbral = |d| menor que esto = estable; sig = false → «dentro del margen» (gris)
-export function Var({d, unidad = 'pp', dec = 1, sube = 'bien', umbral = 0, sig = true, corto}) {
+export function Var({d, unidad = 'pp', dec = 1, sube = 'bien', umbral = 0, sig = true}) {
   if (d == null || !isFinite(d)) return <span className="var nada">—</span>;
   const igual = Math.abs(d) < Math.max(umbral, Math.pow(10, -dec) / 2);
   const c = sube === 'neutro' ? 'neutro' : igual || !sig ? 'estable' : d > 0 ? 'sube' : 'baja';
   const flecha = igual ? '■' : d > 0 ? '▲' : '▼';
   return (
     <span className={'var ' + c}>
-      {flecha} {sgn(d, dec)}{corto ? '' : ' ' + unidad}
+      {flecha} {sgn(d, dec)} {unidad}
       <span className="sr"> {c === 'sube' ? 'mejora' : c === 'baja' ? 'empeora' : c === 'estable' ? 'estable' : ''}</span>
     </span>
   );
@@ -74,7 +103,8 @@ export function Var({d, unidad = 'pp', dec = 1, sube = 'bien', umbral = 0, sig =
 // ------------------------------------------------------------ sparkline (todos los meses; los elegidos con punto; primero rojo, último en tinta)
 // Se dibuja al tamaño real que le da el CSS (sin estirar): con preserveAspectRatio="none" + vector-effect el trazo animado con
 // pathLength quedaba cortado a la mitad y el punto final salía ovalado (corregido 2026-12-16).
-export function Spark({pts, n, sel = [], alto = 40, color = 'var(--rojo)', fin = 'var(--ink)'}) {
+// halo = el último punto late (tarjetas KPI)
+export function Spark({pts, n, sel = [], alto = 40, color = 'var(--rojo)', fin = 'var(--ink)', halo}) {
   const ref = useRef(null), [tam, setTam] = useState(null);
   useEffect(() => {
     const el = ref.current;
@@ -97,14 +127,11 @@ export function Spark({pts, n, sel = [], alto = 40, color = 'var(--rojo)', fin =
       <motion.path d={d} fill="none" stroke={color} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"
         initial={{pathLength: 0}} animate={{pathLength: 1}} transition={{duration: 1.1, ease: 'easeOut'}} />
       {pts.filter((p) => sel.indexOf(p.i) >= 0 && p !== u).map((p) => <circle key={p.i} cx={X(p.i)} cy={Y(p.v)} r="3.2" fill={color} stroke="var(--panel)" strokeWidth="1.5" />)}
+      {halo && <circle className="tm-halo" cx={X(u.i)} cy={Y(u.v)} r="7" fill={fin} />}
       <circle cx={X(u.i)} cy={Y(u.v)} r="3.8" fill={fin} stroke="var(--panel)" strokeWidth="1.5" />
     </svg>
   );
 }
-
-export const Leyenda = ({items}) => (
-  <div className="leyenda">{items.map(([c, t]) => <span key={t}><i style={{background: c}} />{t}</span>)}</div>
-);
 
 // ------------------------------------------------------------ chips de segmento y marcas con explicación
 export const COL_SEG = {'Compañía': 'var(--rojo)', UMM: 'var(--s-umm)', UMC: 'var(--s-umc)'};
@@ -178,7 +205,7 @@ const tramos = (pts) => {                                     // meses seguidos 
 
 // ------------------------------------------------------------ tendencia mensual del %: líneas + franja de encuestas (otro gráfico, mismo eje x)
 // series = [{k, nombre, color, pts: [{i, v, t, p}]}] · vol = encuestas por mes de la primera serie · clic en un mes = solo ese; Ctrl/Mayús = lo suma
-export function Tendencia({series, vol, per, sel, onMes, nmin = 30, alto = 220, corto, version}) {
+export function Tendencia({series, vol, per, sel, onMes, nmin = 30, alto = 220, version}) {
   const tip = useTip(), ref = useRef(null), W = useAncho(ref, 640), [fuera, setFuera] = useState([]), uid = 'tg' + useId().replace(/[^a-zA-Z0-9]/g, '');
   const vis = series.filter((s) => fuera.indexOf(s.k) < 0 && s.pts.length);
   const vs = [];
@@ -193,7 +220,7 @@ export function Tendencia({series, vol, per, sel, onMes, nmin = 30, alto = 220, 
   const X = (i) => pl + ix + (n > 1 ? (i * ancho) / (n - 1) : ancho / 2), Y = (v) => pt + ((hi - v) / (hi - lo)) * alto;
   const col = n > 1 ? ancho / (n - 1) : ancho, mxV = vol ? Math.max.apply(null, vol.concat([1])) : 1;
   // meses de 3 letras si «ene-26» no cabe (enero lleva el año); con muchos meses, uno sí y otro no (el último siempre)
-  const tres = corto || col < 52, salto = col < 24 ? 2 : 1;
+  const tres = col < 52, salto = col < 24 ? 2 : 1;
   const etqMes = (p, i) => ((n - 1 - i) % salto ? '' : !tres ? mesC(p) : p.slice(4) === '01' && i > 0 ? 'ene ' + p.slice(2, 4) : mesC(p).slice(0, 3));
   const fin = vis.map((s) => { const u = s.pts[s.pts.length - 1]; return {s, u, y: Y(u.v)}; }).sort((a, b) => a.y - b.y);
   fin.forEach((e, j) => { if (j && e.y - fin[j - 1].y < 24) e.y = fin[j - 1].y + 24; });
@@ -361,51 +388,18 @@ export function Dona({x, color = 'var(--rojo)', resto = 'var(--resto)', etq, ver
   );
 }
 
-// ------------------------------------------------------------ pesas (dumbbell): dos puntos por fila sobre la misma escala
-// items = [{k, nombre, a, b, ta, tb, x, tip}] · esc = [mín, máx]
-export function Pesas({items, esc, colA, colB, sel, onClick, vacio = 'Sin datos con estos filtros'}) {
-  const tip = useTip(), lo = esc[0], hi = esc[1], X = (v) => ((v - lo) / (hi - lo || 1)) * 100;
-  if (!items.length) return <p className="vacio">{vacio}</p>;
-  return (
-    <ol className={'pesas' + (sel != null ? ' con-sel' : '')}>
-      {items.map((it, j) => {
-        const on = sel === it.k, a = it.a, b = it.b, hayA = a != null, hayB = b != null;
-        return (
-          <motion.li key={it.k} className={on ? 'on' : ''} initial={{opacity: 0, y: 8}} animate={{opacity: 1, y: 0}} transition={{delay: j * 0.04}}>
-            <button type="button" className="pz" aria-pressed={on} onClick={() => onClick && onClick(it.k)} {...(it.tip ? tip(it.tip) : {})}>
-              <span className="pz-n">{it.num}</span>
-              <span className="pz-et">{it.nombre}</span>
-              <span className="pz-eje">
-                {hayA && hayB && <motion.span className="pz-linea" initial={{left: X(lo) + '%', width: 0}} animate={{left: X(Math.min(a, b)) + '%', width: (X(Math.max(a, b)) - X(Math.min(a, b))) + '%'}} transition={{duration: 0.8, delay: 0.1 + j * 0.04}} />}
-                {hayB && <motion.span className="pz-p b" style={{background: colB}} initial={{left: X(lo) + '%'}} animate={{left: X(b) + '%'}} transition={{duration: 0.8, delay: 0.1 + j * 0.04}}><em>{it.tb}</em></motion.span>}
-                {hayA && <motion.span className="pz-p a" style={{background: colA}} initial={{left: X(lo) + '%'}} animate={{left: X(a) + '%'}} transition={{duration: 0.8, delay: 0.1 + j * 0.04}}><em>{it.ta}</em></motion.span>}
-              </span>
-              <span className="pz-x">{it.x}</span>
-            </button>
-          </motion.li>
-        );
-      })}
-    </ol>
-  );
-}
-
 // ------------------------------------------------------------ iconos de línea
 const ICO = {
   facilidad: 'M6 19.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM18 8.5a2 2 0 1 0 0-4 2 2 0 0 0 0 4zM8 17.5h5.5a3 3 0 0 0 0-6h-3a3 3 0 0 1 0-6H16',
   satisfaccion: 'M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 1 0 0-17M8.5 14c.9 1.3 2.1 2 3.5 2s2.6-.7 3.5-2M9 9.5v.5M15 9.5v.5',
   indicador: 'M5 19V11M10 19V6M15 19v-5M20 19V9M3.5 19.5h17',
-  calidad: 'M12 3l8 3v6c0 4.4-3.4 8-8 9-4.6-1-8-4.6-8-9V6zM8.5 12l2.5 2.5 4.5-5',
-  guia: 'M12 3.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 1 0 0-17M9.8 9.5a2.3 2.3 0 1 1 3 2.2c-.5.2-.8.6-.8 1.1v.7M12 16.3v.2',
   sol: 'M12 8a4 4 0 1 0 0 8 4 4 0 1 0 0-8M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4',
   luna: 'M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z',
   ir: 'M5 12h14M13 6l6 6-6 6',
-  bajar: 'M12 4v11M7 10.5l5 5 5-5M5 20h14',
   cerrar: 'M6 6l12 12M18 6L6 18',
   buscar: 'M11 4a7 7 0 1 0 0 14 7 7 0 1 0 0-14M20 20l-4-4',
   alerta: 'M12 4.5l8.5 14.5h-17zM12 10v4M12 16.6v.2',
-  mes: 'M4.5 6.5h15v13h-15zM4.5 10.5h15M8.5 4v4M15.5 4v4',
   abrir: 'M8 10l4 4 4-4',
-  copiar: 'M9 9h10v10H9zM5 15V5h10',
 };
 export const Ico = ({k}) => (
   <svg className="ico" viewBox="0 0 24 24" aria-hidden="true"><path d={ICO[k] || ICO.indicador} /></svg>

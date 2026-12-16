@@ -2,7 +2,7 @@
 // indicador × segmento × mes, las cifras oficiales de etl/config.py, sumas de varios meses, filtros y alertas completas.
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
-import {NIVELES, SEGS, alertas, anterior, buscar, csv, enMeses, filasDe, modelo, rango, seleccion, sumaFilas, tabla} from './logica.js';
+import {NIVELES, SEGS, alertas, anterior, buscar, enMeses, filasDe, modelo, rango, seleccion, sumaFilas, tabla} from './logica.js';
 
 const js = fs.readFileSync(new URL('../../tablero/datos.js', import.meta.url), 'utf8');
 const D = JSON.parse(js.slice(js.indexOf('window.DATOS=') + 13).trim().replace(/;$/, ''));
@@ -42,7 +42,6 @@ for (const I of D.indicadores) {
     for (const ms of [[P - 1], rango(P - 3, P - 1)]) {
       alertas(D, M, {meses: ms, cats: [], est: []}).lista.forEach((a) => assert.ok(a.nivel in NIVELES && a.r && isFinite(a.d)));
     }
-    assert.ok(csv(D, I, M, {cats: [], est: []}, [P - 1], 'x').split('\r\n').length > M.cats.length);
   }
 }
 // Las cifras oficiales son las de la copia fija del Excel (tests/fixtures, las exige pytest). Si el Excel de Inputs/ cambió

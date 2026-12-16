@@ -4,7 +4,7 @@ import {createPortal} from 'react-dom';
 import {AnimatePresence, motion} from 'motion/react';
 import {etqCorta, etqMeses, f0, fN, mesC, mesL, p1, pp} from './formato.js';
 import {NIVELES, alertas, anterior, enMeses, extremos, movimientos, nombreSel, prioritarias, seleccion, sumaFilas} from './logica.js';
-import {COL_SEG, Cuenta, Dona, Ico, Info, SegChips, Selector, Spark, Tendencia, Var} from './ui.jsx';
+import {COL_SEG, Cuenta, Dona, Ico, Info, Kpi, SegChips, Selector, Spark, Tendencia, Var} from './ui.jsx';
 import {TablaDetalle, pieTabla} from './tabla.jsx';
 
 const Em = ({children}) => <em className="em">{children}</em>;
@@ -93,21 +93,21 @@ export function VistaIndicador({c}) {
       </Hero>
 
       <div className="kpis k3" data-tour="kpis">
-        <div className="kpi">
+        <Kpi i={0} version={version}>
           <span className="et">Encuestas<Info>Volumetría: respuestas válidas de {nombre.toLowerCase()} en {M.seg}, {etqMeses(per, ms)}.</Info></span>
           <span className="v"><Cuenta v={x ? x.t : null} /></span>
-          <Spark pts={per.map((_, i) => (v[i] ? {i, v: v[i][0]} : null)).filter(Boolean)} n={P} sel={ms} />
+          <Spark pts={per.map((_, i) => (v[i] ? {i, v: v[i][0]} : null)).filter(Boolean)} n={P} sel={ms} halo />
           {segs('t')}
           <span className="pie">{x && xb ? <><Var d={(x.t / xb.t - 1) * 100} unidad="%" sube="neutro" /> vs {etqAnt}</> : 'sin periodo anterior para comparar'}</span>
-        </div>
-        <div className="kpi k-rojo">
+        </Kpi>
+        <Kpi i={1} version={version} className="k-rojo">
           <span className="et">{I.positivo}<Info>{I.definicion} Más alto = mejor.</Info></span>
           <span className="v"><Cuenta v={x ? x.p : null} /></span>
-          <Spark pts={serie(v).map((p) => ({i: p.i, v: p.v}))} n={P} sel={ms} color="#fff" fin="#1A1517" />
+          <Spark pts={serie(v).map((p) => ({i: p.i, v: p.v}))} n={P} sel={ms} color="#fff" fin="#1A1517" halo />
           {segs('p')}
           <span className="pie">{x ? <><b className="kpi-pct">{p1(x.pct)}</b> de las encuestas · <Var d={d} umbral={U.pp} /> {etqAnt ? 'vs ' + etqAnt : ''}</> : 'sin encuestas'}</span>
-        </div>
-        <KpiAlertas D={D} al={al} mov={mov} per={per} abierto={alertasAbiertas} abrir={() => setAlertas(true)} />
+        </Kpi>
+        <KpiAlertas D={D} al={al} mov={mov} per={per} abierto={alertasAbiertas} abrir={() => setAlertas(true)} version={version} />
       </div>
 
       <div className="g g-2-1" data-tour="graficos">
@@ -158,11 +158,11 @@ export function VistaIndicador({c}) {
 }
 
 // ------------------------------------------------------------ tarjeta de alertas (late con críticas o altas; abre el cajón)
-function KpiAlertas({D, al, mov, per, abierto, abrir}) {
+function KpiAlertas({D, al, mov, per, abierto, abrir, version}) {
   const pr = prioritarias(al), cnt = Object.keys(NIVELES).map((k) => [k, al.lista.filter((a) => a.nivel === k).length]).filter((x) => x[1]);
   const top = al.lista.length ? al.lista[0].nivel : 'ok';
   return (
-    <div className={'kpi kpi-al ' + top} role="button" tabIndex={0} aria-haspopup="dialog" aria-expanded={abierto} data-tour="alertas"
+    <Kpi i={2} version={version} className={'kpi-al ' + top} role="button" tabIndex={0} aria-haspopup="dialog" aria-expanded={abierto} data-tour="alertas"
       onClick={abrir} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); abrir(); } }}>
       <span className="et"><Ico k="alerta" />Alertas<Info>{reglas(D, al.i, al.j, per)}</Info></span>
       <span className="v"><Cuenta v={pr.length} /><small>{pr.length === 1 ? 'prioritaria' : 'prioritarias'}</small></span>
@@ -173,7 +173,7 @@ function KpiAlertas({D, al, mov, per, abierto, abrir}) {
         </ol>
       )}
       <span className="pie">{al.j != null ? mesC(per[al.i]) + ' frente a ' + mesC(per[al.j]) : 'Sin mes anterior para comparar'} · <b>Ver todas</b></span>
-    </div>
+    </Kpi>
   );
 }
 

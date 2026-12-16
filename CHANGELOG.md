@@ -1,5 +1,16 @@
 # Cambios
 
+## v1.4 · 2026-12-16
+- Tarjetas KPI con movimiento en todos los indicadores: entran escalonadas, se elevan e inclinan un poco hacia el cursor, una
+  luz suave sigue al cursor, un brillo las cruza cada vez que cambia el corte y el último punto del minigráfico late. Quietas
+  con movimiento reducido.
+- Recorrido guiado: una línea que da la vuelta a la pieza enfocada y a la tarjeta del recorrido, pasando de rojo a negro.
+- Ajustado a Tableau 1350 × 750: encabezado y tarjetas más compactos (titular, KPI y arranque de la tendencia en la primera
+  pantalla); la nota «Compañía = UMM + UMC» sube a la esquina del encabezado.
+- Subtítulo del banner: «Dirección de experiencia a clientes».
+- Limpieza: fuera las pesas, la leyenda suelta, el CSV, iconos y estilos de las vistas Calidad/Guía y de descargas que ya no
+  existían; el cierre del recorrido ya no remite a la vista Guía.
+
 ## v1.3.1 · 2026-12-16
 - Minigráficos de los KPI, la tabla y las alertas con el trazo completo y el punto final redondo: se dibujan al tamaño real
   (antes se estiraban y la animación cortaba la línea a la mitad).

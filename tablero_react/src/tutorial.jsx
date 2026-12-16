@@ -1,9 +1,10 @@
 // tutorial.jsx · recorrido guiado que se abre cada vez que se entra: bienvenida, un paso por pieza (con foco sobre la pieza
 // real del tablero) y cierre. Siguiente / Anterior / Saltar, ← → Esc, casilla «No mostrar al entrar» (se guarda en este
 // equipo) y el botón ? de la barra (o la tecla ?) para volver a verlo. En celular la tarjeta va arriba o abajo, lejos del foco.
+// La pieza enfocada y la tarjeta llevan una línea que les da la vuelta cambiando de rojo a negro (centra la atención, 2026-12-16).
 import {useEffect, useLayoutEffect, useRef, useState} from 'react';
 import {createPortal} from 'react-dom';
-import {AnimatePresence, motion} from 'motion/react';
+import {AnimatePresence, motion, useReducedMotion} from 'motion/react';
 
 export const CLAVE_GUIA = 'facilidad-sat-guia';
 export function mostrarAlEntrar() {
@@ -30,6 +31,36 @@ const pasos = (D) => {
       x: <>Arriba el total y luego las categorías 01 a 07. El círculo <b className="mm-demo">+</b> abre sus tipos de estudio y <b>Expandir todo</b> las abre todas. Pasa el cursor por un % para ver sus encuestas y respuestas positivas. Clic en una fila para verla en la tendencia y el anillo; clic en un encabezado para ordenar.</>},
   ];
 };
+
+// ------------------------------------------------------------ línea que recorre el borde de su caja (la mide: sigue al hueco mientras se
+// mueve). Un tramo de ~30 % del perímetro da la vuelta sin parar y pasa de rojo a negro (CSS); debajo, el aro fino en el color contrario.
+// Halo blanco para que el negro se vea también en el tema oscuro. Con «reducir movimiento» queda el aro rojo quieto.
+function Recorre({radio}) {
+  const ref = useRef(null), [tam, setTam] = useState(null), quieto = useReducedMotion();
+  useLayoutEffect(() => {
+    const caja = ref.current && ref.current.parentNode;
+    if (!caja) return undefined;
+    const medir = () => { const w = caja.offsetWidth, h = caja.offsetHeight; setTam((t) => (t && t[0] === w && t[1] === h ? t : [w, h])); };
+    medir();
+    if (typeof ResizeObserver === 'undefined') return undefined;
+    const ro = new ResizeObserver(medir);
+    ro.observe(caja);
+    return () => ro.disconnect();
+  }, []);
+  if (!tam || tam[0] < 8 || tam[1] < 8) return <svg ref={ref} className="recorre" aria-hidden="true" />;
+  const g = 1.5, w = tam[0] - 2 * g, h = tam[1] - 2 * g, r = Math.max(0, Math.min(radio - g, w / 2, h / 2));
+  const L = 2 * (w + h) - 8 * r + 2 * Math.PI * r, tramo = L * 0.3;
+  const caja = {x: g, y: g, width: w, height: h, rx: r, ry: r};
+  return (
+    <svg ref={ref} className="recorre" width={tam[0]} height={tam[1]} aria-hidden="true">
+      <rect className="rc-aro" {...caja} />
+      {!quieto && (
+        <motion.rect className="rc-linea" {...caja} strokeDasharray={tramo.toFixed(1) + ' ' + (L - tramo).toFixed(1)}
+          initial={{strokeDashoffset: 0}} animate={{strokeDashoffset: -L}} transition={{duration: 3.2, ease: 'linear', repeat: Infinity}} />
+      )}
+    </svg>
+  );
+}
 
 const entre = (v, a, b) => Math.max(a, Math.min(b, v));
 const resorte = {type: 'spring', stiffness: 260, damping: 30};
@@ -133,7 +164,7 @@ export function Tutorial({D, abierto, cerrar, preparar}) {
     <>
       <span className="tour-et">Listo</span>
       <h3 id="tour-t">Ya puedes explorar</h3>
-      <p id="tour-x">Para repetir el recorrido usa el botón <b className="q-demo">?</b> de la barra o la tecla <kbd>?</kbd>. Las definiciones, la numeración 01–07 y cómo se actualiza cada mes están en la vista <b>Guía</b>.</p>
+      <p id="tour-x">Para repetir el recorrido usa el botón <b className="q-demo">?</b> de la barra o la tecla <kbd>?</kbd>. Cada <b className="q-demo">?</b> junto a una cifra explica cómo se calcula.</p>
     </>
   );
 
@@ -142,9 +173,10 @@ export function Tutorial({D, abierto, cerrar, preparar}) {
       {abierto && (
         <motion.div className="tour" key="tour" initial={{opacity: 0}} animate={{opacity: 1}} exit={{opacity: 0}} transition={{duration: 0.2}}>
           <div className="tour-capa" />
-          {hueco ? <motion.div className="tour-hueco" initial={false} animate={hueco} transition={resorte} /> : <div className="tour-velo" />}
+          {hueco ? <motion.div className="tour-hueco" initial={false} animate={hueco} transition={resorte}><Recorre radio={18} /></motion.div> : <div className="tour-velo" />}
           <motion.div ref={carta} className={'tour-carta' + (hueco ? '' : ' centro')} role="dialog" aria-modal="true" aria-labelledby="tour-t" aria-describedby="tour-x"
             style={{width: cw}} initial={false} animate={pos} transition={resorte}>
+            <Recorre radio={24} />
             <button type="button" className="tour-x" onClick={cerrar}>Saltar</button>
             <AnimatePresence mode="wait" initial={false}>
               <motion.div key={i} initial={{opacity: 0, x: 14}} animate={{opacity: 1, x: 0}} exit={{opacity: 0, x: -14}} transition={{duration: 0.16}}>{cuerpo}</motion.div>

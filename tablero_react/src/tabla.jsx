@@ -121,4 +121,3 @@ export function TablaDetalle({c}) {
 export const pieTabla = (I, etqAnt, nMin) => (
   <>% = {I.positivo.toLowerCase()} ÷ encuestas · pasa el cursor por un % para ver sus encuestas · variación en puntos porcentuales (pp) frente a {etqAnt || 'el periodo anterior'} · base baja = menos de {nMin} encuestas</>
 );
-export {mesL};

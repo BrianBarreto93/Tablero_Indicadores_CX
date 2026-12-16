@@ -4,7 +4,8 @@ Uso (Playwright vive en el venv de claro_agente_ai; Chromium necesita las librer
     LD_LIBRARY_PATH=$HOME/.local/pwlibs/usr/lib/x86_64-linux-gnu \
         /opt/apps/claro_agente_ai/.venv/bin/python pruebas/navegador.py [carpeta_de_capturas]
 
-Revisa: sin errores de consola ni peticiones fuera del archivo; sin desplazamiento horizontal en 390, 1000, 1250 y 1440 px;
+Revisa: sin errores de consola ni peticiones fuera del archivo; sin desplazamiento horizontal en 390, 1000, 1333, 1350 y 1440 px; a 1350×750 (Tableau) el titular y las tres tarjetas KPI
+caben en la primera pantalla y la tendencia arranca en ella; tarjetas KPI con movimiento; línea que recorre el foco del recorrido;
 el recorrido guiado aparece al entrar y se puede recorrer y saltar; teclas 1–2; selector de mes (como el de Recurrencia); segmento con color;
 sin botones de descarga; etiquetas de datos en la tendencia; resumen al pasar el cursor por un % de la tabla; buscador «whatsapp» (filtra
 y cambia los KPI); segmento; expandir todo; cajón de alertas; líneas por segmento; tema oscuro; movimiento reducido; y que
@@ -72,19 +73,25 @@ def main():
     with sync_playwright() as p:
         nav = p.chromium.launch()
 
-        print("1250×750 · claro · recorrido guiado al entrar")
-        ctx, pg = abrir(nav, url, 1250, 750, guia=True)
+        print("1350×750 · claro · Tableau · recorrido guiado al entrar")
+        ctx, pg = abrir(nav, url, 1350, 750, guia=True)
         revisar(pg.locator(".tour-carta").is_visible(), "el recorrido aparece al entrar")
-        foto(pg, "01_bienvenida_1250.png")
+        revisar(pg.locator(".tour-carta .recorre .rc-linea").count() == 1, "la tarjeta del recorrido lleva la línea que da la vuelta")
+        foto(pg, "01_bienvenida_1350.png")
         pg.get_by_role("button", name="Empezar el recorrido").click()
         pg.wait_for_timeout(700)
         revisar(pg.locator(".tour-hueco").is_visible(), "paso 1 con foco sobre la pieza")
-        foto(pg, "02_paso1_vistas_1250.png")
+        revisar(pg.locator(".tour-hueco .recorre .rc-linea").count() == 1, "el foco lleva la línea que recorre el borde")
+        o1 = pg.evaluate("getComputedStyle(document.querySelector('.tour-hueco .rc-linea')).strokeDashoffset")
+        pg.wait_for_timeout(500)
+        o2 = pg.evaluate("getComputedStyle(document.querySelector('.tour-hueco .rc-linea')).strokeDashoffset")
+        revisar(o1 != o2, f"la línea se mueve ({o1} → {o2})")
+        foto(pg, "02_paso1_vistas_1350.png")
         for k in range(2, 8):
             pg.keyboard.press("ArrowRight")
             pg.wait_for_timeout(650)
             if k in (4, 5, 7):
-                foto(pg, f"03_paso{k}_1250.png")
+                foto(pg, f"03_paso{k}_1350.png")
         pg.keyboard.press("ArrowRight")
         pg.wait_for_timeout(400)
         revisar("Ya puedes explorar" in pg.locator(".tour-carta").inner_text(), "cierre del recorrido")
@@ -98,10 +105,27 @@ def main():
         pg.wait_for_timeout(400)
         revisar(pg.locator(".tour").count() == 0, "Esc lo salta")
         pg.wait_for_timeout(1200)
-        foto(pg, "04_facilidad_1250.png")
-        foto(pg, "05_facilidad_1250_completo.png", True)
-        sin_scroll_h(pg, "1250")
-        limpio(pg, "1250")
+        revisar(pg.locator(".cab-t p").inner_text() == "Dirección de experiencia a clientes", "subtítulo del banner")
+        kp = pg.evaluate("document.querySelector('.kpis').getBoundingClientRect().bottom")
+        y = pg.evaluate("document.querySelector('.p-tend').getBoundingClientRect().top")
+        revisar(kp <= 750 and y < 700, f"1350×750: KPI completos (hasta {kp:.0f}) y la tendencia arranca en la primera pantalla (y = {y:.0f})")
+        revisar(pg.locator(".kpis .kpi-brillo").count() == 3, "las tres tarjetas KPI llevan brillo y luz")
+        pg.locator(".kpis .kpi").nth(1).hover()
+        pg.wait_for_timeout(700)
+        tr = pg.evaluate("getComputedStyle(document.querySelectorAll('.kpis .kpi')[1]).transform")
+        revisar(tr not in ("none", ""), f"la tarjeta KPI se eleva e inclina al pasar ({tr[:40]})")
+        foto(pg, "04_facilidad_1350.png")
+        foto(pg, "05_facilidad_1350_completo.png", True)
+        sin_scroll_h(pg, "1350")
+        limpio(pg, "1350")
+        ctx.close()
+
+        print("1333×750 · Tableau con barra de desplazamiento")
+        ctx, pg = abrir(nav, url, 1333, 750)
+        pg.wait_for_timeout(900)
+        foto(pg, "05b_facilidad_1333.png")
+        sin_scroll_h(pg, "1333")
+        limpio(pg, "1333")
         ctx.close()
 
         print("1000×800 · claro · Tableau Desktop")

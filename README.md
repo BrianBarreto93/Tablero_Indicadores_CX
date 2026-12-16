@@ -108,7 +108,7 @@ cd tablero_react && npm run check    # logica.js reproduce las cifras del ETL (4
 LD_LIBRARY_PATH=$HOME/.local/pwlibs/usr/lib/x86_64-linux-gnu \
   /opt/apps/claro_agente_ai/.venv/bin/python pruebas/navegador.py /ruta/capturas
 ```
-`navegador.py` copia el HTML solo a una carpeta vacía y lo abre por `file://`. Lo prueba en claro, oscuro, 1250×750,
+`navegador.py` copia el HTML solo a una carpeta vacía y lo abre por `file://`. Lo prueba en claro, oscuro, 1350×750 (Tableau),
 1000×800 (Tableau), 390 px, con movimiento reducido y en un Chromium viejo. Comprueba que no haya errores, peticiones
 externas ni desplazamiento horizontal.
 

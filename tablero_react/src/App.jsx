@@ -163,7 +163,7 @@ function Tablero() {
         <img className="cab-img" src={banner} width="3840" height="269" alt="Claro" />
         <div className="cab-t">
           <h1>Facilidad y Satisfacción</h1>
-          <p>Seguimiento mensual de Facilidad y SAT por categoría y tipo de estudio</p>
+          <p>Dirección de experiencia a clientes</p>
         </div>
         <div className="sello"><span>Actualizado</span><b>{fecha}</b><small>{mesC(PER[0])} a {mesC(PER[P - 1])} · {P} meses</small></div>
       </header>

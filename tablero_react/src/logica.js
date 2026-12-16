@@ -6,7 +6,7 @@
 export const SEGS = ['Compañía', 'UMM', 'UMC'];
 export const rango = (a, b) => { const r = []; for (let i = a; i <= b; i++) r.push(i); return r; };
 const mas = (a, b) => (!a ? (b ? [b[0], b[1]] : 0) : !b ? a : [a[0] + b[0], a[1] + b[1]]);
-export const sinTildes = (s) => String(s == null ? '' : s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+const sinTildes = (s) => String(s == null ? '' : s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const plano = (s) => sinTildes(s).replace(/[^a-z0-9]+/g, ' ').trim();
 const ultimo = (a) => a[a.length - 1];
 
@@ -202,21 +202,4 @@ export function opcionesEst(M, st, ms) {
     c.est.forEach((e) => out.push({v: e.id, etq: e.nombre, sub: c.num + ' · ' + c.nombre, segs: e.segs, n: (enMeses(e.v, ms) || {t: 0}).t}));
   });
   return out;
-}
-
-// ------------------------------------------------------------ CSV con los filtros activos (lo que muestra la tabla)
-export function csv(D, I, M, st, ms, etqMeses) {
-  const T = tabla(M, st, ms, {k: 'num', dir: 1}), f2 = (x) => (x == null ? '' : x.toFixed(2).replace('.', ','));
-  const cab = ['indicador', 'segmento', 'meses', 'numero', 'categoria', 'tipo_fila', 'estudio', 'segmentos', 'encuestas',
-    'positivos', 'porcentaje', 'variacion_pp', 'periodo_anterior', 'notas'];
-  const lin = filasDe(T).map((f) => {
-    const r = f.r, a = f.x.a, c = r.tipo === 'e' ? r.cat : r.tipo === 'c' ? r : null;
-    const notas = [];
-    ms.forEach((pi) => r.notas(pi).forEach((n) => notas.push(D.periodos[pi] + ' ' + n.s + ': ' + n.texto)));
-    return [I.nombre, M.seg, etqMeses, c ? c.num : '', c ? c.nombre : '', {t: 'Total', c: 'Categoría', e: 'Estudio'}[r.tipo],
-      r.tipo === 'e' ? r.nombre : '', r.segs.join(' + '), a ? a.t : '', a ? a.p : '', a ? f2(a.pct) : '', f2(f.x.d),
-      T.ant ? T.ant.map((i) => D.periodos[i]).join(' ') : '', notas.join(' | ')]
-      .map((v) => { v = String(v); return /[;"\n\r]/.test(v) ? '"' + v.replace(/"/g, '""') + '"' : v; }).join(';');
-  });
-  return '﻿' + [cab.join(';')].concat(lin).join('\r\n');
 }
