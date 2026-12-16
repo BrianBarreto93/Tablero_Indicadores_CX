@@ -1,5 +1,9 @@
 # Cambios
 
+## v1.4.1 · 2026-12-16
+- El tutorial ya no muestra barras de desplazamiento: la línea que lo recorre se medía con el borde y quedaba 2 px más
+  grande que la tarjeta. Si la tarjeta no cabe (pantallas muy bajas) se desplaza igual, sin barra visible.
+
 ## v1.4 · 2026-12-16
 - Tarjetas KPI con movimiento en todos los indicadores: entran escalonadas, se elevan e inclinan un poco hacia el cursor, una
   luz suave sigue al cursor, un brillo las cruza cada vez que cambia el corte y el último punto del minigráfico late. Quietas

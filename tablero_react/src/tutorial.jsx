@@ -40,7 +40,8 @@ function Recorre({radio}) {
   useLayoutEffect(() => {
     const caja = ref.current && ref.current.parentNode;
     if (!caja) return undefined;
-    const medir = () => { const w = caja.offsetWidth, h = caja.offsetHeight; setTam((t) => (t && t[0] === w && t[1] === h ? t : [w, h])); };
+    // por dentro del borde (clientWidth): con offsetWidth la línea quedaba 2 px más grande y abría barras de desplazamiento
+    const medir = () => { const w = caja.clientWidth, h = caja.clientHeight; setTam((t) => (t && t[0] === w && t[1] === h ? t : [w, h])); };
     medir();
     if (typeof ResizeObserver === 'undefined') return undefined;
     const ro = new ResizeObserver(medir);
@@ -176,7 +177,7 @@ export function Tutorial({D, abierto, cerrar, preparar}) {
           {hueco ? <motion.div className="tour-hueco" initial={false} animate={hueco} transition={resorte}><Recorre radio={18} /></motion.div> : <div className="tour-velo" />}
           <motion.div ref={carta} className={'tour-carta' + (hueco ? '' : ' centro')} role="dialog" aria-modal="true" aria-labelledby="tour-t" aria-describedby="tour-x"
             style={{width: cw}} initial={false} animate={pos} transition={resorte}>
-            <Recorre radio={24} />
+            <Recorre radio={23} />
             <button type="button" className="tour-x" onClick={cerrar}>Saltar</button>
             <AnimatePresence mode="wait" initial={false}>
               <motion.div key={i} initial={{opacity: 0, x: 14}} animate={{opacity: 1, x: 0}} exit={{opacity: 0, x: -14}} transition={{duration: 0.16}}>{cuerpo}</motion.div>

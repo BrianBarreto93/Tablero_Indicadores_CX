@@ -77,6 +77,8 @@ def main():
         ctx, pg = abrir(nav, url, 1350, 750, guia=True)
         revisar(pg.locator(".tour-carta").is_visible(), "el recorrido aparece al entrar")
         revisar(pg.locator(".tour-carta .recorre .rc-linea").count() == 1, "la tarjeta del recorrido lleva la línea que da la vuelta")
+        sb = pg.evaluate("(() => { const c = document.querySelector('.tour-carta'); return [c.scrollWidth - c.clientWidth, c.scrollHeight - c.clientHeight, c.offsetWidth - c.clientWidth - 2]; })()")
+        revisar(sb[0] <= 0 and sb[1] <= 0 and sb[2] <= 0, f"el tutorial no muestra barras de desplazamiento {sb}")
         foto(pg, "01_bienvenida_1350.png")
         pg.get_by_role("button", name="Empezar el recorrido").click()
         pg.wait_for_timeout(700)
