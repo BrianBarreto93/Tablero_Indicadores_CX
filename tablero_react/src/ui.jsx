@@ -72,19 +72,32 @@ export function Var({d, unidad = 'pp', dec = 1, sube = 'bien', umbral = 0, sig =
 }
 
 // ------------------------------------------------------------ sparkline (todos los meses; los elegidos con punto; primero rojo, último en tinta)
+// Se dibuja al tamaño real que le da el CSS (sin estirar): con preserveAspectRatio="none" + vector-effect el trazo animado con
+// pathLength quedaba cortado a la mitad y el punto final salía ovalado (corregido 2026-12-16).
 export function Spark({pts, n, sel = [], alto = 40, color = 'var(--rojo)', fin = 'var(--ink)'}) {
-  if (pts.length < 2) return <svg className="spark" viewBox="0 0 200 40" aria-hidden="true" />;
-  const W = 200, H = alto, vs = pts.map((p) => p.v), mn = Math.min.apply(null, vs), mx = Math.max.apply(null, vs), r = mx - mn || 1;
-  const X = (i) => (n > 1 ? (i / (n - 1)) * (W - 8) + 4 : W / 2), Y = (v) => H - 6 - ((v - mn) / r) * (H - 14);
+  const ref = useRef(null), [tam, setTam] = useState(null);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return undefined;
+    const medir = () => { const r = el.getBoundingClientRect(); if (r.width > 0) setTam([Math.round(r.width), Math.round(r.height) || alto]); };
+    medir();
+    if (typeof ResizeObserver === 'undefined') return undefined;
+    const ro = new ResizeObserver(medir);
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, [alto]);
+  if (pts.length < 2 || !tam) return <svg ref={ref} className="spark" aria-hidden="true" />;
+  const W = tam[0], H = tam[1], vs = pts.map((p) => p.v), mn = Math.min.apply(null, vs), mx = Math.max.apply(null, vs), r = mx - mn || 1;
+  const X = (i) => (n > 1 ? (i / (n - 1)) * (W - 10) + 5 : W / 2), Y = (v) => H - 6 - ((v - mn) / r) * (H - 13);
   const d = pts.map((p, k) => (k ? 'L' : 'M') + X(p.i).toFixed(1) + ' ' + Y(p.v).toFixed(1)).join(' ');
   const u = pts[pts.length - 1];
   return (
-    <svg className="spark" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" aria-hidden="true">
-      <motion.path d={`${d} L${X(u.i)} ${H} L${X(pts[0].i)} ${H} Z`} fill={color} initial={{opacity: 0}} animate={{opacity: 0.1}} transition={{duration: 1}} />
-      <motion.path d={d} fill="none" stroke={color} strokeWidth="2.2" strokeLinecap="round" vectorEffect="non-scaling-stroke"
+    <svg ref={ref} className="spark" viewBox={`0 0 ${W} ${H}`} aria-hidden="true">
+      <motion.path d={`${d} L${X(u.i).toFixed(1)} ${H} L${X(pts[0].i).toFixed(1)} ${H} Z`} fill={color} initial={{opacity: 0}} animate={{opacity: 0.1}} transition={{duration: 1}} />
+      <motion.path d={d} fill="none" stroke={color} strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round"
         initial={{pathLength: 0}} animate={{pathLength: 1}} transition={{duration: 1.1, ease: 'easeOut'}} />
-      {pts.filter((p) => sel.indexOf(p.i) >= 0 && p !== u).map((p) => <circle key={p.i} cx={X(p.i)} cy={Y(p.v)} r="3.2" fill={color} stroke="var(--panel)" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />)}
-      <circle cx={X(u.i)} cy={Y(u.v)} r="3.8" fill={fin} stroke="var(--panel)" strokeWidth="1.5" vectorEffect="non-scaling-stroke" />
+      {pts.filter((p) => sel.indexOf(p.i) >= 0 && p !== u).map((p) => <circle key={p.i} cx={X(p.i)} cy={Y(p.v)} r="3.2" fill={color} stroke="var(--panel)" strokeWidth="1.5" />)}
+      <circle cx={X(u.i)} cy={Y(u.v)} r="3.8" fill={fin} stroke="var(--panel)" strokeWidth="1.5" />
     </svg>
   );
 }

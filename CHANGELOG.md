@@ -1,5 +1,9 @@
 # Cambios
 
+## v1.3.1 · 2026-12-16
+- Minigráficos de los KPI, la tabla y las alertas con el trazo completo y el punto final redondo: se dibujan al tamaño real
+  (antes se estiraban y la animación cortaba la línea a la mitad).
+
 ## v1.3 · 2026-12-16
 - `Actualizar_Tablero.bat` reemplaza a `Ejecutar_tablero.bat`. Instala Python si falta (solo para el usuario), arma
   `.venv-win`, instala las librerías que falten (`etl/preparar.py`, con reintento para redes con inspección y soporte de
